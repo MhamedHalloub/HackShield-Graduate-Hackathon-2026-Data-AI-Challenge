@@ -25,3 +25,6 @@ runs_vehide_train.log
 results_llm_arbiter.log
 yolo26n.pt
 eval/data/dev-photos/
+# local app data: uploaded claims and reviewer decisions may hold personal data
+results/uploads/
+results/reviews.jsonl

@@ -129,7 +129,7 @@ def decide_rules(store: EvidenceStore, index: ClauseIndex) -> tuple[DecisionReco
         b.step("La clause C-04 impose une revue fraude ; un signal n'est pas une preuve de fraude.",
                b.clause("C-04", "fraud review contradictions"))
         return b.record("undetermined", "fraud_review", "Transmis en revue fraude : "
-                        + " ; ".join(store.consistency.issues[:3]) + ". Aucune conclusion de fraude n'est tiree.",
+                        + " ; ".join(store.consistency.issues[:3]).rstrip(".") + ". Aucune conclusion de fraude n'est tiree.",
                         0.85, risk="high", errors=review), b.retrieval
 
     # 5. evidence completeness (C-03)

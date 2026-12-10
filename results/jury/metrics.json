@@ -79,8 +79,8 @@
   "incident_type_classified_only": null
  },
  "operations": {
-  "latency_mean_s": 0.0058,
-  "latency_p95_s": 0.0121,
+  "latency_mean_s": 0.0053,
+  "latency_p95_s": 0.0116,
   "cost_per_claim_eur": 0.0,
   "model_calls_total": 0,
   "regenerations_total": 0

@@ -17,6 +17,8 @@ AMOUNT_MINOR = 1.2
 LATE_DAYS = 30
 
 
+_SEV_FR = {"none": "nul", "minor": "leger", "moderate": "moyen", "severe": "importants"}
+
 def _d(s) -> date | None:
     try:
         return date.fromisoformat(str(s)[:10])
@@ -104,8 +106,9 @@ def audit(store: EvidenceStore) -> Consistency:
         claimed = vocab.SEVERITY_RANK[desc.attributes["severity"]]
         if claimed - worst >= 1 and claimed == 3:
             add("severity_mismatch", "soft",
-                f"La description annonce des degats {desc.attributes['severity']} mais les photos montrent au plus "
-                f"un dommage {next(k for k, v in vocab.SEVERITY_RANK.items() if v == worst)}.",
+                f"La description annonce des degats {_SEV_FR.get(desc.attributes['severity'], desc.attributes['severity'])} "
+                f"mais les photos montrent au plus un dommage "
+                f"{_SEV_FR.get(w := next(k for k, v in vocab.SEVERITY_RANK.items() if v == worst), w)}.",
                 [desc.evidence_id] + [i.evidence_id for i in damaged_imgs])
 
     # 6. declared type vs description wording

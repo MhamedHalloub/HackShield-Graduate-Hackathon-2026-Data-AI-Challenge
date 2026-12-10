@@ -181,10 +181,12 @@ def analyse_yolo(path: Path, conf: float | None = None) -> dict:
                          imgsz=cfg.get("imgsz", 640), augment=cfg.get("augment", False), verbose=False)[0]
     w, h = Image.open(path).size
     dets = []
-    for box, c, p in zip(pred.boxes.xyxy.tolist(), pred.boxes.cls.tolist(), pred.boxes.conf.tolist()):
+    for box, nbox, c, p in zip(pred.boxes.xyxy.tolist(), pred.boxes.xyxyn.tolist(), pred.boxes.cls.tolist(),
+                               pred.boxes.conf.tolist()):
         name = model.names[int(c)]
         dets.append({"type": VEHIDE_CLASSES.get(name, name), "conf": round(float(p), 3),
-                     "area_ratio": round(_area(box) / (w * h), 4)})
+                     "area_ratio": round(_area(box) / (w * h), 4),
+                     "box": [round(v, 4) for v in nbox]})  # normalised x1, y1, x2, y2 (for display)
     total = sum(d["area_ratio"] for d in dets)
     severe_types = {"missing_part", "tear", "broken_glass", "puncture"}
     if not dets:

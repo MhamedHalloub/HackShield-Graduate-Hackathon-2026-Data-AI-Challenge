@@ -66,6 +66,11 @@ streamlit run app.py
 uvicorn vericlaim.api:app --port 8000
 ```
 
+The demo UI (in French) also accepts **new claims**: choose "Nouveau dossier" in the sidebar, fill in the
+declaration and policy, and upload photos (JPG, PNG, WEBP, SVG) and a repair quote (PDF, TXT). The claim goes
+through the same loader and pipeline as the datasets. Uploads stay local in `results/uploads/` (git-ignored).
+On real photos the detector's damage boxes are drawn on the image.
+
 Output format: [results/example-decision.json](results/example-decision.json) (fields required by
 `RESULTS_EXPECTATIONS.md`, plus `reasoning` steps with their citations and `error_states`).
 
