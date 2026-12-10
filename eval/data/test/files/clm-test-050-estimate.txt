@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0050
+Vehicule: modele fictif VC-01
+Zone: coffre
+Total amount: 1510 EUR
+Estimate date: 2027-01-21

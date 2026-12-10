@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0095
+Vehicule: modele fictif VC-01
+Zone: rear bumper
+Montant total TTC: 2 730,00 EUR
+Date du devis: 15/01/2027

@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0162
+Vehicule: modele fictif VC-01
+Zone: engine
+Total amount: 5740 EUR
+Estimate date: 2026-11-05

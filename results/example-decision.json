@@ -1,0 +1,54 @@
+{
+ "claim_id": "CLM-SYN-001",
+ "decision": "covered",
+ "route": "automatic",
+ "fraud_score": 0.0,
+ "fraud_risk": "low",
+ "fraud_signals": [],
+ "eligible_amount_eur": 1550.0,
+ "citations": [
+  "ev-form-incident-date",
+  "ev-form-incident-type",
+  "ev-policy-coverage",
+  "ev-policy-period",
+  "C-01",
+  "ev-pdf-estimate-amount",
+  "ev-image-damage-left-side-damage",
+  "ev-form-declared-amount",
+  "ev-policy-deductible",
+  "C-05"
+ ],
+ "confidence": 0.88,
+ "needs_human_review": false,
+ "explanation": "Sinistre couvert (C-01). Montant eligible : devis de 1850 EUR moins la franchise de 300 EUR = 1550 EUR (C-05).",
+ "reasoning": [
+  {
+   "statement": "Sinistre 'collision' survenu le 2026-11-17, pendant la periode de validite, garantie 'collision_damage' souscrite.",
+   "citations": [
+    "ev-form-incident-date",
+    "ev-form-incident-type",
+    "ev-policy-coverage",
+    "ev-policy-period",
+    "C-01"
+   ]
+  },
+  {
+   "statement": "Le devis (1850 EUR) et les photos (portiere avant gauche) concordent avec la declaration.",
+   "citations": [
+    "ev-pdf-estimate-amount",
+    "ev-image-damage-left-side-damage",
+    "ev-form-declared-amount"
+   ]
+  },
+  {
+   "statement": "Montant eligible = 1850 EUR - franchise 300 EUR = 1550 EUR.",
+   "citations": [
+    "ev-pdf-estimate-amount",
+    "ev-policy-deductible",
+    "C-05"
+   ]
+  }
+ ],
+ "error_states": [],
+ "arbiter": "rules"
+}

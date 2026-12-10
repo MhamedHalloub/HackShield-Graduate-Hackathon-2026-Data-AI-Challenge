@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0019
+Vehicule: modele fictif VC-01
+Zone: coffre
+Montant total TTC: 1210 EUR
+Date du devis: 2026-11-19

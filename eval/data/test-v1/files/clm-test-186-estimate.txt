@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0186
+Vehicule: modele fictif VC-01
+Zone: pare-chocs avant
+Total amount: 440 EUR
+Estimate date: 2026-12-04

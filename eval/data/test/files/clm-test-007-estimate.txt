@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0007
+Vehicule: modele fictif VC-01
+Zone: portiere arriere gauche
+Total amount: 1170 EUR
+Estimate date: 2026-11-26

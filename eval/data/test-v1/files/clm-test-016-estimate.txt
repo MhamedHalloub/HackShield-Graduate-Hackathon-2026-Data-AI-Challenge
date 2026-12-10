@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0016
+Vehicule: modele fictif VC-01
+Zone: engine
+Montant total TTC: 2 630,00 EUR
+Date du devis: 15/11/2026

@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0047
+Vehicule: modele fictif VC-01
+Zone: front bumper
+Total amount: 3310 EUR
+Estimate date: 2026-11-24

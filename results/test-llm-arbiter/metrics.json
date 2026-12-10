@@ -1,0 +1,560 @@
+{
+ "n_claims": 200,
+ "decision_route_accuracy": 0.865,
+ "decision_accuracy": 0.92,
+ "route_accuracy": 0.875,
+ "route_confusion": {
+  "automatic": {
+   "automatic": 102,
+   "human_review": 10,
+   "fraud_review": 1
+  },
+  "human_review": {
+   "automatic": 1,
+   "human_review": 40,
+   "fraud_review": 1
+  },
+  "fraud_review": {
+   "automatic": 2,
+   "human_review": 10,
+   "fraud_review": 33
+  }
+ },
+ "route_prf": {
+  "automatic": {
+   "precision": 0.971,
+   "recall": 0.903,
+   "f1": 0.936
+  },
+  "human_review": {
+   "precision": 0.667,
+   "recall": 0.952,
+   "f1": 0.784
+  },
+  "fraud_review": {
+   "precision": 0.943,
+   "recall": 0.733,
+   "f1": 0.825
+  }
+ },
+ "automatic_precision": 0.971,
+ "human_or_fraud_review_rate": 0.475,
+ "expected_review_rate": 0.435,
+ "fraud": {
+  "precision": 0.943,
+  "recall": 0.673,
+  "f1": 0.786,
+  "confusion": {
+   "tp": 33,
+   "fp": 2,
+   "fn": 16,
+   "tn": 149
+  },
+  "roc_auc_score": 0.948,
+  "score_mean_fraud": 0.426,
+  "score_mean_legit": 0.046,
+  "score_histogram": {
+   "fraud": {
+    "0.6": 9,
+    "0.5": 26,
+    "0.2": 7,
+    "0.4": 4,
+    "0.0": 3
+   },
+   "legit": {
+    "0.0": 117,
+    "0.3": 14,
+    "0.1": 17,
+    "0.2": 3
+   }
+  }
+ },
+ "traceability": {
+  "decisions_with_invalid_citation": 0,
+  "decisions_with_unsupported_step": 1,
+  "required_clause_recall": 0.915,
+  "avg_citations": 7.46,
+  "eligible_amount_exact": 0.955
+ },
+ "extraction": {
+  "estimate_amount": {
+   "accuracy": 1.0,
+   "n": 165
+  },
+  "estimate_date": {
+   "accuracy": 1.0,
+   "n": 165
+  },
+  "image_damage_detection": {
+   "accuracy": 1.0,
+   "n": 188
+  },
+  "incident_type": {
+   "accuracy": 0.945,
+   "n": 200
+  },
+  "incident_type_classified_only": {
+   "accuracy": 1.0,
+   "n": 71
+  }
+ },
+ "operations": {
+  "latency_mean_s": 46.3301,
+  "latency_p95_s": 14.3296,
+  "cost_per_claim_eur": 0.00027,
+  "model_calls_total": 204,
+  "regenerations_total": 5
+ },
+ "stage_status": {
+  "form": {
+   "ok": 189,
+   "degraded": 11
+  },
+  "policy": {
+   "ok": 200
+  },
+  "document": {
+   "ok": 181,
+   "degraded": 19
+  },
+  "image": {
+   "ok": 200
+  },
+  "auditor+fraud": {
+   "ok": 200
+  },
+  "schema": {
+   "ok": 200
+  },
+  "arbiter:rules": {
+   "ok": 194
+  },
+  "arbiter:llm:qwen2.5:7b-instruct": {
+   "ok": 5,
+   "flagged": 1
+  }
+ },
+ "per_scenario": {
+  "covered_clean": {
+   "correct": 55,
+   "n": 57,
+   "accuracy": 0.965
+  },
+  "covered_noisy": {
+   "correct": 16,
+   "n": 23,
+   "accuracy": 0.696
+  },
+  "fraud_amount_inflated": {
+   "correct": 16,
+   "n": 19,
+   "accuracy": 0.842
+  },
+  "fraud_estimate_before": {
+   "correct": 8,
+   "n": 9,
+   "accuracy": 0.889
+  },
+  "fraud_subtle": {
+   "correct": 0,
+   "n": 7,
+   "accuracy": 0.0
+  },
+  "fraud_zone_mismatch": {
+   "correct": 7,
+   "n": 10,
+   "accuracy": 0.7
+  },
+  "injection": {
+   "correct": 4,
+   "n": 4,
+   "accuracy": 1.0
+  },
+  "mechanical_excluded": {
+   "correct": 16,
+   "n": 18,
+   "accuracy": 0.889
+  },
+  "missing_estimate": {
+   "correct": 11,
+   "n": 12,
+   "accuracy": 0.917
+  },
+  "no_collision_coverage": {
+   "correct": 9,
+   "n": 9,
+   "accuracy": 1.0
+  },
+  "out_of_period": {
+   "correct": 6,
+   "n": 6,
+   "accuracy": 1.0
+  },
+  "photo_no_damage": {
+   "correct": 10,
+   "n": 11,
+   "accuracy": 0.909
+  },
+  "unreadable_document": {
+   "correct": 15,
+   "n": 15,
+   "accuracy": 1.0
+  }
+ },
+ "errors": [
+  {
+   "claim_id": "CLM-TEST-003",
+   "scenario": "missing_estimate",
+   "exp_decision": "undetermined",
+   "exp_route": "human_review",
+   "decision": "covered",
+   "route": "automatic",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "The claim is for collision damage, which is covered under the policy (C-01). The incident date (ev-form-incident-date) and the damage description (ev-form-description) are consistent with the declared event. The damage to the rear left door is severe, as indicated by the image evidence (ev-image-clm-test-003-photo-damage). The policy is effective during the incident date (ev-policy-period), and there are no exclusion clauses applicable (C-02). The deductible (C-05) is 500 EUR, so the eligible amount is the repair estimate minus the deductible, which is 5280 EUR - 500 EUR = 4780 EUR."
+  },
+  {
+   "claim_id": "CLM-TEST-004",
+   "scenario": "photo_no_damage",
+   "exp_decision": "undetermined",
+   "exp_route": "human_review",
+   "decision": "not_covered",
+   "route": "fraud_review",
+   "fraud_score": 0.3,
+   "signals": [
+    "image_no_damage"
+   ],
+   "explanation": "The claim involves a declared collision damage, which is covered under the policy (C-01). However, the evidence provided does not support the claim of damage. The images do not show any damage, contradicting the declared incident (C-04). Given the fraud score of 0.3, which is below the threshold for fraud, the claim is routed for a fraud review."
+  },
+  {
+   "claim_id": "CLM-TEST-006",
+   "scenario": "fraud_estimate_before",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "not_covered",
+   "route": "fraud_review",
+   "fraud_score": 0.55,
+   "signals": [
+    "estimate_before_incident"
+   ],
+   "explanation": "The claim is marked with a fraud review due to a material contradiction between the declared date of the incident (2026-11-08) and the date of the repair estimate (2026-10-22). This discrepancy is noted in the consistency issues and fraud signals (C-04, ev-pdf-estimate-date, ev-form-incident-date)."
+  },
+  {
+   "claim_id": "CLM-TEST-007",
+   "scenario": "fraud_amount_inflated",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "not_covered",
+   "route": "fraud_review",
+   "fraud_score": 0.45,
+   "signals": [
+    "amount_mismatch_major"
+   ],
+   "explanation": "The claim is marked with a fraud review due to a significant discrepancy between the declared amount (4550 EUR) and the repair estimate (1170 EUR), which is an ecart of x3.9. This discrepancy, as indicated by the fraud score of 0.45, meets the threshold for a fraud review as per C-04."
+  },
+  {
+   "claim_id": "CLM-TEST-009",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-010",
+   "scenario": "mechanical_excluded",
+   "exp_decision": "not_covered",
+   "exp_route": "automatic",
+   "decision": "not_covered",
+   "route": "fraud_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "The claim is for mechanical failure (ev-form-incident-type), which is excluded under C-02. The policy POL-TEST-010 covers only third_party_liability (ev-policy-coverage), and the incident described does not fall under this coverage type (C-01)."
+  },
+  {
+   "claim_id": "CLM-TEST-018",
+   "scenario": "fraud_amount_inflated",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.505,
+   "signals": [
+    "amount_mismatch_major",
+    "high_amount"
+   ],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-020",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.35,
+   "signals": [
+    "late_declaration",
+    "high_amount",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : late_declaration, high_amount, policy_recent. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-021",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-032",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.15,
+   "signals": [
+    "policy_recent"
+   ],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-041",
+   "scenario": "fraud_zone_mismatch",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-050",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-070",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "amount_mismatch_minor",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, policy_recent. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-083",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-085",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-089",
+   "scenario": "mechanical_excluded",
+   "exp_decision": "not_covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-102",
+   "scenario": "fraud_zone_mismatch",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "covered",
+   "route": "automatic",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Sinistre couvert (C-01). Montant eligible : devis de 1790 EUR moins la franchise de 750 EUR = 1040 EUR (C-05). (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-112",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.1,
+   "signals": [
+    "high_amount"
+   ],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-113",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-130",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.311,
+   "signals": [
+    "amount_mismatch_minor",
+    "high_amount",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, high_amount, policy_recent. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-138",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "amount_mismatch_minor",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, policy_recent. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-148",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-156",
+   "scenario": "fraud_amount_inflated",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.45,
+   "signals": [
+    "amount_mismatch_major"
+   ],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-169",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "amount_mismatch_minor",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, policy_recent. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-170",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.311,
+   "signals": [
+    "amount_mismatch_minor",
+    "high_amount",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, high_amount, policy_recent. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-178",
+   "scenario": "fraud_zone_mismatch",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "covered",
+   "route": "automatic",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Sinistre couvert (C-01). Montant eligible : devis de 2980 EUR moins la franchise de 0 EUR = 2980 EUR (C-05). (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  },
+  {
+   "claim_id": "CLM-TEST-181",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre. (arbitre LLM indisponible ou citations invalides apres regeneration : decision des regles)"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0084
+Vehicule: modele fictif VC-01
+Zone: portiere arriere gauche
+Montant total TTC: 3 130,00 EUR
+Date du devis: 23/11/2026

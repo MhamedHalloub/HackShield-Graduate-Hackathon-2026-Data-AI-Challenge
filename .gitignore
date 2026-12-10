@@ -10,4 +10,17 @@ data/raw/
 participants-github.csv
 invite-results-*.csv
 HackShield-2026-Data-AI-participants.xlsx
-participants-email-list*.txt
+participants-email-list*.txt# team 42: local datasets, weights and training runs
+data/vehide/*
+!data/vehide/README.md
+runs/
+models/*.pt
+*.pt
+
+# real-photo claim sets contain VehiDE images: regenerate with eval.generate --raster-dir (see docs/VISION.md)
+eval/data/test-photos/
+eval/data/photos-preview/
+results/photos-preview/
+runs_vehide_train.log
+results_llm_arbiter.log
+yolo26n.pt

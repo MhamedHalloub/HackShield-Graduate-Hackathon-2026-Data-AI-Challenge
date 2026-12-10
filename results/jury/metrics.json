@@ -1,0 +1,134 @@
+{
+ "n_claims": 4,
+ "decision_route_accuracy": 1.0,
+ "decision_accuracy": 1.0,
+ "route_accuracy": 1.0,
+ "route_confusion": {
+  "automatic": {
+   "automatic": 2,
+   "human_review": 0,
+   "fraud_review": 0
+  },
+  "human_review": {
+   "automatic": 0,
+   "human_review": 1,
+   "fraud_review": 0
+  },
+  "fraud_review": {
+   "automatic": 0,
+   "human_review": 0,
+   "fraud_review": 1
+  }
+ },
+ "route_prf": {
+  "automatic": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "human_review": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  },
+  "fraud_review": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0
+  }
+ },
+ "automatic_precision": 1.0,
+ "human_or_fraud_review_rate": 0.5,
+ "expected_review_rate": 0.5,
+ "fraud": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "confusion": {
+   "tp": 1,
+   "fp": 0,
+   "fn": 0,
+   "tn": 3
+  },
+  "roc_auc_score": 1.0,
+  "score_mean_fraud": 0.822,
+  "score_mean_legit": 0.351,
+  "score_histogram": {
+   "fraud": {
+    "0.8": 1
+   },
+   "legit": {
+    "0.0": 1,
+    "0.3": 1,
+    "0.8": 1
+   }
+  }
+ },
+ "traceability": {
+  "decisions_with_invalid_citation": 0,
+  "decisions_with_unsupported_step": 0,
+  "required_clause_recall": 1.0,
+  "avg_citations": 7.75,
+  "eligible_amount_exact": 1.0
+ },
+ "extraction": {
+  "estimate_amount": null,
+  "estimate_date": null,
+  "image_damage_detection": null,
+  "incident_type": null,
+  "incident_type_classified_only": null
+ },
+ "operations": {
+  "latency_mean_s": 0.0058,
+  "latency_p95_s": 0.0121,
+  "cost_per_claim_eur": 0.0,
+  "model_calls_total": 0,
+  "regenerations_total": 0
+ },
+ "stage_status": {
+  "form": {
+   "ok": 4
+  },
+  "policy": {
+   "ok": 4
+  },
+  "document": {
+   "ok": 4
+  },
+  "image": {
+   "ok": 4
+  },
+  "auditor+fraud": {
+   "ok": 4
+  },
+  "schema": {
+   "ok": 4
+  },
+  "arbiter:rules": {
+   "ok": 4
+  }
+ },
+ "per_scenario": {
+  "CLM-SYN-001": {
+   "correct": 1,
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "CLM-SYN-002": {
+   "correct": 1,
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "CLM-SYN-003": {
+   "correct": 1,
+   "n": 1,
+   "accuracy": 1.0
+  },
+  "CLM-SYN-004": {
+   "correct": 1,
+   "n": 1,
+   "accuracy": 1.0
+  }
+ },
+ "errors": []
+}

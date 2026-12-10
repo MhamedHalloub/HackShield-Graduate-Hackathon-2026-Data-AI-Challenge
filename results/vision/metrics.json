@@ -1,0 +1,22 @@
+{
+ "dataset": "VehiDE (Kaggle, Apache 2.0) - test = held-out half of official val",
+ "model": "YOLOv8 fine-tuned (detection, 7 damage classes)",
+ "test_images": 1162,
+ "mAP50": 0.487,
+ "mAP50-95": 0.308,
+ "precision": 0.597,
+ "recall": 0.464,
+ "image_level_damage_recall": 0.87,
+ "latency_ms_per_photo_p50": 31.7,
+ "latency_ms_per_photo_p95": 45.1,
+ "train_minutes": 68.1,
+ "per_class_mAP50-95": {
+  "missing_part": 0.489,
+  "tear": 0.179,
+  "dent": 0.107,
+  "scratch": 0.159,
+  "puncture": 0.307,
+  "broken_light": 0.321,
+  "broken_glass": 0.591
+ }
+}

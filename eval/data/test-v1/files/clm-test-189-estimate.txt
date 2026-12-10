@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0189
+Vehicule: modele fictif VC-01
+Zone: trunk lid
+Montant total TTC: 2050 EUR
+Date du devis: 2026-12-01

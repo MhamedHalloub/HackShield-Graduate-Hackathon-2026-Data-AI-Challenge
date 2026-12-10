@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0178
+Vehicule: modele fictif VC-01
+Zone: coffre
+Montant total TTC: 700,00 EUR
+Date du devis: 16/01/2027

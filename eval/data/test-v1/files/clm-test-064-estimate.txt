@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0064
+Vehicule: modele fictif VC-01
+Zone: front right door
+Montant total TTC: 2 320,00 EUR
+Date du devis: 22/11/2026

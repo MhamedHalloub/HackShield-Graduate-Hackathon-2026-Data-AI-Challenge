@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0015
+Vehicule: modele fictif VC-01
+Zone: front right fender
+Total amount: 7290 EUR
+Estimate date: 2026-11-14

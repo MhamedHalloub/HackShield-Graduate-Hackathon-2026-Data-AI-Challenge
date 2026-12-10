@@ -1,0 +1,30 @@
+{
+ "split": "val",
+ "rule": "top box IoU>=0.5 with any labelled damage",
+ "bins": [
+  {
+   "lo": 0.25,
+   "hi": 0.4,
+   "n": 148,
+   "precision": 0.439
+  },
+  {
+   "lo": 0.4,
+   "hi": 0.55,
+   "n": 169,
+   "precision": 0.55
+  },
+  {
+   "lo": 0.55,
+   "hi": 0.7,
+   "n": 246,
+   "precision": 0.736
+  },
+  {
+   "lo": 0.7,
+   "hi": 1.0,
+   "n": 476,
+   "precision": 0.895
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0174
+Vehicule: modele fictif VC-01
+Zone: rear left door
+Total amount: 8110 EUR
+Estimate date: 2026-11-10
