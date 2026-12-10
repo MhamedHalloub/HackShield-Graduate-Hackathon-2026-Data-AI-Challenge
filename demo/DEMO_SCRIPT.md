@@ -11,15 +11,15 @@ Every scenario below was run through the pipeline before the demo; the expected 
 
 ## 1. A normal claim, settled in seconds (1 min)
 
-Sidebar → **Source: Cas jury** → **CLM-SYN-001**.
+Sidebar → **Jeu de dossiers: Cas jury**. The app opens on the **File de travail** (work queue): fraud first, then handler, then automatic. Say: *"This is what a claims handler sees in the morning."* Click **CLM-SYN-001**.
 
 - Verdict card: **Couvert : 1 550 EUR a verser**, decision automatique.
-- Tab **4. Decision**: each step with its citations; "1 850 EUR − franchise 300 EUR = 1 550 EUR" points to the quote and the policy.
+- Verdict card: the ✓ checks (citations, amount, dates, photo zone). Tab **Décision**: each step with its citations; "1 850 EUR − franchise 300 EUR = 1 550 EUR" points to the quote and the policy.
 - Say: *"Half of claims are settled like this, and when it decides alone it is right 98% of the time."*
 
 ## 2. "Try to fool it" (3 min)
 
-Sidebar → **Source: Nouveau dossier (deposer des fichiers)**. Same form for every trap:
+Sidebar → **Jeu de dossiers: Nouveau dossier (déposer des fichiers)**. The form is pre-filled with the normal claim; drop the files at the top. Same form for every trap:
 
 | Field | Value |
 |---|---|
@@ -29,7 +29,7 @@ Sidebar → **Source: Nouveau dossier (deposer des fichiers)**. Same form for ev
 | Police | Saisir une police (Collision, franchise 300 EUR, 2026-01-01 → 2026-12-31) |
 | Photo | `demo/files/photo-dessin.svg` (the drawing shows which side of the car is damaged) |
 
-Then change one thing per trap. Click **Deposer un autre dossier** between traps.
+Then change one thing per trap. Click **Déposer un autre dossier** between traps.
 
 | Trap | What to change | Expected result |
 |---|---|---|
@@ -44,16 +44,16 @@ Invite a jury member to choose the trap, or to type their own description.
 
 ## 3. And if the AI lies? (1 min)
 
-Back to **Cas jury → CLM-SYN-001**, tab **4. Decision**, open **Test anti-hallucination : et si le decideur mentait ?**
+Back to **Cas jury → CLM-SYN-001**, tab **Décision**, at the bottom open **Test anti-hallucination : et si le décideur mentait ?**
 
-- **Citer une preuve qui n'existe pas** → *Lancer le test* → **Bloque**: `citation_invalid: evidence 'ev-photo-inventee-damage' not in EvidenceStore`.
+- **Citer une preuve qui n'existe pas** → *Lancer le test* → **Bloqué**: the evidence `ev-photo-inventee-damage` does not exist in the file.
 - **Annoncer un montant que rien ne justifie** → **Bloque**: 12 345 EUR is supported by no evidence.
 
 Say: *"Every decision, ours or an LLM's, passes this gate. A decision that cannot be verified is never applied: it goes to a claims handler, without an amount."*
 
 ## 4. Close on the numbers (30 s)
 
-Tab **6. Evaluation** → **Test (200 dossiers)**: 0 wrong automatic payments, 100% precision when automatic, 42.5% settled with no handler, 0 invalid citations, 250 damaged files handled with 0 crashes.
+Tab **Performance** → **Test (200)**, then **Test, sans règle de zone** to show the 2 frauds that the zone rule stops: 0 wrong automatic payments, 100% precision when automatic, 42.5% settled with no handler, 0 invalid citations, 250 damaged files handled with 0 crashes.
 
 ## If something goes wrong
 

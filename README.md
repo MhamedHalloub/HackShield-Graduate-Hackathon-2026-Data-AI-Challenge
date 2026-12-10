@@ -76,7 +76,7 @@ streamlit run app.py
 uvicorn vericlaim.api:app --port 8000
 ```
 
-The demo UI (in French) also accepts **new claims**: choose "Nouveau dossier" in the sidebar, fill in the
+The demo UI (in French) opens on a **work queue** (fraud-suspect claims first, then claims for a handler, then automatic decisions); click a claim to see its verdict, what was checked and what was not, and the cited reasoning. Design choices and their sources: [docs/UI.md](docs/UI.md). It also accepts **new claims**: choose "Nouveau dossier" in the sidebar, fill in the
 declaration and policy, and upload photos (JPG, PNG, WEBP, SVG) and a repair quote (PDF, TXT). The claim goes
 through the same loader and pipeline as the datasets. Uploads stay local in `results/uploads/` (git-ignored).
 On real photos the detector's damage boxes are drawn on the image.

@@ -263,7 +263,7 @@ def build():
         ["Contract reasoner", "section-aware clause split, BM25 with FR/EN expansion, explicit exclusion flag", "yes"],
         ["Arbiter", "decision table (default) or local LLM qwen2.5-7B (JSON schema, forced citations, "
                     "validated and regenerated up to 2×, falls back to rules)", "rules: yes / LLM: no"],
-        ["Stack", "Python 3.11, FastAPI, Streamlit (demo, review portal, dashboard), pytest, Ollama, Ultralytics",
+        ["Stack", "Python 3.11, FastAPI, Streamlit (work queue, claim view with verification checklist, review portal, performance dashboard; see docs/UI.md), pytest, Ollama, Ultralytics",
          ""],
     ], widths=[3.2 * cm, 11 * cm, 2.8 * cm]))
 
