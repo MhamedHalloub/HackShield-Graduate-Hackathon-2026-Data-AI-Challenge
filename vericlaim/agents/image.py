@@ -152,6 +152,15 @@ def _yolo():
 CALIBRATION = YOLO_WEIGHTS.with_name("vehide-calibration.json")
 
 
+def _inference_settings() -> dict:
+    """Detector settings (imgsz, test-time augmentation, score floor) chosen on the dev split and
+    stored with the calibration they were measured with, so both always match."""
+    try:
+        return json.loads(CALIBRATION.read_text(encoding="utf-8")).get("inference", {})
+    except (OSError, ValueError):
+        return {}
+
+
 def _calibrated(score: float) -> float:
     """Evidence confidence for a detection = precision measured on VehiDE val for that score bin
     (eval/vehide.py calibrate). Falls back to the raw score."""
@@ -164,10 +173,12 @@ def _calibrated(score: float) -> float:
     return round(score, 3)
 
 
-def analyse_yolo(path: Path, conf: float = 0.25) -> dict:
+def analyse_yolo(path: Path, conf: float | None = None) -> dict:
     from PIL import Image
     model = _yolo()
-    pred = model.predict(str(path), conf=conf, verbose=False)[0]
+    cfg = _inference_settings()
+    pred = model.predict(str(path), conf=conf if conf is not None else cfg.get("conf", 0.25),
+                         imgsz=cfg.get("imgsz", 640), augment=cfg.get("augment", False), verbose=False)[0]
     w, h = Image.open(path).size
     dets = []
     for box, c, p in zip(pred.boxes.xyxy.tolist(), pred.boxes.cls.tolist(), pred.boxes.conf.tolist()):

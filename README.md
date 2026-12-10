@@ -26,7 +26,8 @@ verified citations and a draft letter.
 
 **With real photos.** The damage detector is a YOLOv8s trained on VehiDE. On 1,161 held-out photos it reaches
 mAP50 0.487 and flags 87 % of damaged photos. With the same 200 test claims using real VehiDE photos instead of
-drawings: decision + route 71.5 %, automatic precision 97.3 %. Uncertain photos go to human review
+drawings: decision + route 77.5 %, automatic precision 97.7 % (960 px input with test-time augmentation,
+chosen on a separate dev split). Uncertain photos go to human review
 (`results/test-photos`, [docs/VISION.md](docs/VISION.md)).
 
 The four official cases (`data/synthetic-dataset`) are 4/4 correct with the required citations

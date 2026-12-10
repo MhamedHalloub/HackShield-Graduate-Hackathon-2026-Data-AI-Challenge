@@ -344,7 +344,9 @@ def build():
                        widths=[8 * cm, 8 * cm]))
     if CALIB:
         s.append(p("Photo evidence confidence is calibrated on the VehiDE val split only: for each band of the "
-                   "detector's top score, the share of top boxes that overlap a labelled damage (IoU &gt;= 0.5).", B))
+                   "detector's top score, the share of top boxes that overlap a labelled damage (IoU &gt;= 0.5). "
+                   f"Inference settings chosen on the real-photo dev split: {CALIB.get('inference')} "
+                   "(dev decision+route 84.2% at 640 px, 89.2% at 960 px with test-time augmentation).", B))
         s.append(table([["Top score", "Val photos", "Box correct = evidence confidence"]] +
                        [[f"{b['lo']:.2f}-{b['hi']:.2f}", b["n"], b["precision"]] for b in CALIB["bins"]],
                        widths=[4 * cm, 4 * cm, 8 * cm]))

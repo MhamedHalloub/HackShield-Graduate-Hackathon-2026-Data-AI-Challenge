@@ -43,10 +43,24 @@ The confidence of a photo's damage evidence is not the raw detector score. It is
 
 | Top score | Val photos | Evidence confidence |
 |---|---|---|
-| 0.25–0.40 | 148 | 0.44 |
-| 0.40–0.55 | 169 | 0.55 |
-| 0.55–0.70 | 246 | 0.74 |
-| 0.70–1.00 | 476 | 0.90 |
+| 0.25–0.40 | 102 | 0.34 |
+| 0.40–0.55 | 159 | 0.55 |
+| 0.55–0.70 | 246 | 0.67 |
+| 0.70–1.00 | 607 | 0.85 |
+
+These values are for the inference settings in use: 960 px input with test-time augmentation (flipped and rescaled copies), score floor 0.25. The settings were chosen on a real-photo **dev** split built from val photos only (`--split dev --seed 7 --raster-dir data/vehide/yolo/val/images --name dev-photos`):
+
+| Setting | Dev decision + route | Dev automatic precision |
+|---|---|---|
+| 640 px | 84.2% | 100% |
+| 960 px | 85.0% | 100% |
+| 640 px + augmentation | 85.0% | 100% |
+| **960 px + augmentation** | **89.2%** | **100%** |
+| 640 px, score floor 0.15 | 84.2% | 100% |
+
+`python -m eval.vehide calibrate --imgsz 960 --augment` writes the calibration and the settings together.
+
+When a claim has several photos, the clearest one carries the photo evidence: one blurry photo next to clear ones no longer forces a human review.
 
 The arbiter needs a confidence of 0.6 or more to decide automatically, so photos with a top score under 0.55 send the claim to human review. The calibration is stored in `models/vehide-calibration.json`.
 
@@ -62,7 +76,8 @@ python -m eval.run_eval --split test-photos
 | Photos | Decision + route | Automatic precision | Review rate |
 |---|---|---|---|
 | Synthetic drawings | 89.0% | 98.1% | 47.5% |
-| Real VehiDE photos | 71.5% | 97.3% | 63.0% |
+| Real VehiDE photos, 640 px (first run) | 71.5% | 97.3% | 63.0% |
+| Real VehiDE photos, 960 px + augmentation | 77.5% | 97.7% | 57.0% |
 
 The accuracy loss comes mostly from clean claims sent to human review when the detector is unsure. Automatic decisions stay precise.
 

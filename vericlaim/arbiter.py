@@ -152,7 +152,9 @@ def decide_rules(store: EvidenceStore, index: ClauseIndex) -> tuple[DecisionReco
                         risk="unknown", errors=errs), b.retrieval
 
     # 6. soft doubts or weak evidence -> human review
-    weak = [e for e in [est, *damaged, itype] if e.confidence < MIN_EVIDENCE_CONFIDENCE]
+    # several photos corroborate each other: the clearest one carries the photo evidence
+    best_photo = max(damaged, key=lambda e: e.confidence)
+    weak = [e for e in [est, best_photo, itype] if e.confidence < MIN_EVIDENCE_CONFIDENCE]
     if fr.score >= fraud_mod.MEDIUM_THRESHOLD or weak or store.consistency.status == "ambiguous" and fr.score > 0.15:
         reasons = [d.code for d in fr.details] + [f"confiance faible {e.evidence_id}" for e in weak]
         b.step(f"Doutes non bloquants : {', '.join(reasons)} (score {fr.score:.2f}).",
@@ -172,7 +174,7 @@ def decide_rules(store: EvidenceStore, index: ClauseIndex) -> tuple[DecisionReco
            decl.evidence_id if decl else None)
     b.step(f"Montant eligible = {basis:.0f} EUR - franchise {deductible:.0f} EUR = {eligible:.0f} EUR.",
            est.evidence_id, ded.evidence_id if ded else None, b.clause("C-05", "deductible subtracted covered claim"))
-    conf = min(e.confidence for e in [est, *damaged, itype, inc])
+    conf = min(e.confidence for e in [est, best_photo, itype, inc])
     return b.record("covered", "automatic", f"Sinistre couvert (C-01). Montant eligible : devis de {basis:.0f} EUR "
                     f"moins la franchise de {deductible:.0f} EUR = {eligible:.0f} EUR (C-05).",
                     min(0.97, conf), eligible=eligible), b.retrieval

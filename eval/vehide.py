@@ -181,7 +181,7 @@ def evaluate(imgsz: int = 640) -> dict:
 
 
 CALIB_OUT = ROOT / "models" / "vehide-calibration.json"
-BINS = [0.25, 0.4, 0.55, 0.7, 1.01]
+BINS = [0.0, 0.25, 0.4, 0.55, 0.7, 1.01]
 
 
 def _iou(a, b) -> float:
@@ -190,7 +190,7 @@ def _iou(a, b) -> float:
     return inter / max(1e-9, (a[2] - a[0]) * (a[3] - a[1]) + (b[2] - b[0]) * (b[3] - b[1]) - inter)
 
 
-def calibrate(imgsz: int = 640) -> dict:
+def calibrate(imgsz: int = 640, augment: bool = False, conf: float = 0.25) -> dict:
     """Map the detector's top box score to an evidence confidence, measured on the VAL split only.
 
     For each val photo the top-scoring box counts as correct when it overlaps a labelled damage
@@ -204,7 +204,7 @@ def calibrate(imgsz: int = 640) -> dict:
         if not lab.exists():
             continue
         try:
-            pred = m.predict(str(img), conf=0.25, imgsz=imgsz, verbose=False, device=0)[0]
+            pred = m.predict(str(img), conf=conf, imgsz=imgsz, augment=augment, verbose=False, device=0)[0]
         except Exception:
             continue
         if not len(pred.boxes):
@@ -222,7 +222,9 @@ def calibrate(imgsz: int = 640) -> dict:
                 stats[i][0] += ok; stats[i][1] += 1
     bins = [{"lo": BINS[i], "hi": min(1.0, BINS[i + 1]), "n": n,
              "precision": round(c / n, 3) if n else None} for i, (c, n) in enumerate(stats)]
-    out = {"split": "val", "rule": "top box IoU>=0.5 with any labelled damage", "bins": bins}
+    bins = [b for b in bins if b["n"]]
+    out = {"split": "val", "rule": "top box IoU>=0.5 with any labelled damage",
+           "inference": {"imgsz": imgsz, "augment": augment, "conf": conf}, "bins": bins}
     CALIB_OUT.write_text(json.dumps(out, indent=1), encoding="utf-8")
     print(json.dumps(out, indent=1))
     return out
@@ -242,13 +244,16 @@ if __name__ == "__main__":
     tp.add_argument("--resume", action="store_true")
     ep = sub.add_parser("evaluate")
     ep.add_argument("--imgsz", type=int, default=640)
-    sub.add_parser("calibrate")
+    cp = sub.add_parser("calibrate")
+    cp.add_argument("--imgsz", type=int, default=640)
+    cp.add_argument("--augment", action="store_true")
+    cp.add_argument("--conf", type=float, default=0.25)
     a = ap.parse_args()
     if a.cmd == "prepare":
         prepare(a.src, a.zip)
     elif a.cmd == "train":
         train(a.epochs, a.imgsz, a.model, a.batch, a.resume)
     elif a.cmd == "calibrate":
-        calibrate()
+        calibrate(a.imgsz, a.augment, a.conf)
     else:
         evaluate(a.imgsz)

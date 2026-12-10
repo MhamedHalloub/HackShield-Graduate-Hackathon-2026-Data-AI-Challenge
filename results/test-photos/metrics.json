@@ -1,12 +1,12 @@
 {
  "n_claims": 200,
- "decision_route_accuracy": 0.715,
- "decision_accuracy": 0.79,
- "route_accuracy": 0.715,
+ "decision_route_accuracy": 0.775,
+ "decision_accuracy": 0.85,
+ "route_accuracy": 0.775,
  "route_confusion": {
   "automatic": {
-   "automatic": 72,
-   "human_review": 40,
+   "automatic": 84,
+   "human_review": 28,
    "fraud_review": 0
   },
   "human_review": {
@@ -22,14 +22,14 @@
  },
  "route_prf": {
   "automatic": {
-   "precision": 0.973,
-   "recall": 0.643,
-   "f1": 0.774
+   "precision": 0.977,
+   "recall": 0.75,
+   "f1": 0.848
   },
   "human_review": {
-   "precision": 0.415,
+   "precision": 0.476,
    "recall": 1.0,
-   "f1": 0.586
+   "f1": 0.645
   },
   "fraud_review": {
    "precision": 1.0,
@@ -37,8 +37,8 @@
    "f1": 0.79
   }
  },
- "automatic_precision": 0.973,
- "human_or_fraud_review_rate": 0.63,
+ "automatic_precision": 0.977,
+ "human_or_fraud_review_rate": 0.57,
  "expected_review_rate": 0.44,
  "fraud": {
   "precision": 1.0,
@@ -50,35 +50,33 @@
    "fn": 19,
    "tn": 149
   },
-  "roc_auc_score": 0.938,
-  "score_mean_fraud": 0.455,
-  "score_mean_legit": 0.085,
+  "roc_auc_score": 0.942,
+  "score_mean_fraud": 0.435,
+  "score_mean_legit": 0.07,
   "score_histogram": {
    "fraud": {
-    "0.6": 16,
-    "0.5": 18,
-    "0.2": 8,
+    "0.6": 18,
+    "0.5": 17,
+    "0.2": 10,
     "0.4": 2,
-    "0.7": 3,
     "0.0": 2,
     "0.3": 2
    },
    "legit": {
-    "0.0": 92,
-    "0.3": 26,
-    "0.1": 24,
-    "0.2": 4,
-    "0.5": 2,
-    "0.4": 1
+    "0.0": 98,
+    "0.3": 20,
+    "0.1": 25,
+    "0.2": 5,
+    "0.5": 1
    }
   }
  },
  "traceability": {
   "decisions_with_invalid_citation": 0,
   "decisions_with_unsupported_step": 0,
-  "required_clause_recall": 0.765,
-  "avg_citations": 7.41,
-  "eligible_amount_exact": 0.805
+  "required_clause_recall": 0.835,
+  "avg_citations": 7.54,
+  "eligible_amount_exact": 0.865
  },
  "extraction": {
   "estimate_amount": {
@@ -90,7 +88,7 @@
    "n": 167
   },
   "image_damage_detection": {
-   "accuracy": 0.891,
+   "accuracy": 0.964,
    "n": 193
   },
   "incident_type": {
@@ -103,8 +101,8 @@
   }
  },
  "operations": {
-  "latency_mean_s": 0.1282,
-  "latency_p95_s": 0.1202,
+  "latency_mean_s": 0.2037,
+  "latency_p95_s": 0.2275,
   "cost_per_claim_eur": 1e-06,
   "model_calls_total": 0,
   "regenerations_total": 0
@@ -136,14 +134,14 @@
  },
  "per_scenario": {
   "covered_clean": {
-   "correct": 40,
+   "correct": 49,
    "n": 63,
-   "accuracy": 0.635
+   "accuracy": 0.778
   },
   "covered_noisy": {
-   "correct": 7,
+   "correct": 10,
    "n": 23,
-   "accuracy": 0.304
+   "accuracy": 0.435
   },
   "fraud_amount_inflated": {
    "correct": 9,
@@ -282,19 +280,6 @@
    "explanation": "Revue humaine : confiance faible ev-image-clm-test-024-photo-damage."
   },
   {
-   "claim_id": "CLM-TEST-027",
-   "scenario": "covered_noisy",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.15,
-   "signals": [
-    "policy_recent"
-   ],
-   "explanation": "Revue humaine : policy_recent, confiance faible ev-image-clm-test-027-photo-damage."
-  },
-  {
    "claim_id": "CLM-TEST-029",
    "scenario": "covered_clean",
    "exp_decision": "covered",
@@ -319,19 +304,6 @@
    "explanation": "Revue humaine : late_declaration, confiance faible ev-image-clm-test-030-photo-damage."
   },
   {
-   "claim_id": "CLM-TEST-034",
-   "scenario": "covered_noisy",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.15,
-   "signals": [
-    "late_declaration"
-   ],
-   "explanation": "Revue humaine : late_declaration, confiance faible ev-image-clm-test-034-photo-damage."
-  },
-  {
    "claim_id": "CLM-TEST-035",
    "scenario": "covered_clean",
    "exp_decision": "covered",
@@ -349,13 +321,12 @@
    "exp_route": "fraud_review",
    "decision": "undetermined",
    "route": "human_review",
-   "fraud_score": 0.465,
+   "fraud_score": 0.235,
    "signals": [
     "late_declaration",
-    "amount_mismatch_minor",
-    "image_no_damage"
+    "amount_mismatch_minor"
    ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor, confiance faible ev-image-clm-test-037-photo-damage."
   },
   {
    "claim_id": "CLM-TEST-038",
@@ -364,22 +335,9 @@
    "exp_route": "automatic",
    "decision": "undetermined",
    "route": "human_review",
-   "fraud_score": 0.3,
-   "signals": [
-    "image_no_damage"
-   ],
-   "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
-  },
-  {
-   "claim_id": "CLM-TEST-039",
-   "scenario": "covered_clean",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
    "fraud_score": 0.0,
    "signals": [],
-   "explanation": "Revue humaine : confiance faible ev-image-clm-test-039-photo-damage."
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
   },
   {
    "claim_id": "CLM-TEST-040",
@@ -394,17 +352,6 @@
     "amount_mismatch_minor"
    ],
    "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
-  },
-  {
-   "claim_id": "CLM-TEST-042",
-   "scenario": "covered_clean",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.0,
-   "signals": [],
-   "explanation": "Revue humaine : confiance faible ev-image-clm-test-042-photo-damage."
   },
   {
    "claim_id": "CLM-TEST-051",
@@ -426,13 +373,12 @@
    "exp_route": "fraud_review",
    "decision": "undetermined",
    "route": "human_review",
-   "fraud_score": 0.465,
+   "fraud_score": 0.235,
    "signals": [
     "late_declaration",
-    "amount_mismatch_minor",
-    "image_no_damage"
+    "amount_mismatch_minor"
    ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
   },
   {
    "claim_id": "CLM-TEST-054",
@@ -487,7 +433,7 @@
     "amount_mismatch_minor",
     "policy_recent"
    ],
-   "explanation": "Revue humaine : amount_mismatch_minor, policy_recent, confiance faible ev-image-clm-test-070-photo-damage."
+   "explanation": "Revue humaine : amount_mismatch_minor, policy_recent."
   },
   {
    "claim_id": "CLM-TEST-075",
@@ -540,17 +486,6 @@
    "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
   },
   {
-   "claim_id": "CLM-TEST-092",
-   "scenario": "covered_clean",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.0,
-   "signals": [],
-   "explanation": "Revue humaine : confiance faible ev-image-clm-test-092-photo-damage."
-  },
-  {
    "claim_id": "CLM-TEST-095",
    "scenario": "fraud_subtle",
    "exp_decision": "undetermined",
@@ -562,20 +497,7 @@
     "late_declaration",
     "amount_mismatch_minor"
    ],
-   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor, confiance faible ev-image-clm-test-095-photo-damage."
-  },
-  {
-   "claim_id": "CLM-TEST-101",
-   "scenario": "covered_clean",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.1,
-   "signals": [
-    "high_amount"
-   ],
-   "explanation": "Revue humaine : high_amount, confiance faible ev-image-clm-test-101-photo-damage."
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
   },
   {
    "claim_id": "CLM-TEST-103",
@@ -584,24 +506,20 @@
    "exp_route": "automatic",
    "decision": "undetermined",
    "route": "human_review",
-   "fraud_score": 0.3,
-   "signals": [
-    "image_no_damage"
-   ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : confiance faible ev-image-clm-test-103-photo-damage."
   },
   {
-   "claim_id": "CLM-TEST-111",
+   "claim_id": "CLM-TEST-108",
    "scenario": "covered_clean",
    "exp_decision": "covered",
    "exp_route": "automatic",
    "decision": "undetermined",
    "route": "human_review",
-   "fraud_score": 0.3,
-   "signals": [
-    "image_no_damage"
-   ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : confiance faible ev-image-clm-test-108-photo-damage."
   },
   {
    "claim_id": "CLM-TEST-113",
@@ -615,17 +533,6 @@
     "image_no_damage"
    ],
    "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
-  },
-  {
-   "claim_id": "CLM-TEST-127",
-   "scenario": "covered_clean",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.0,
-   "signals": [],
-   "explanation": "Revue humaine : confiance faible ev-image-clm-test-127-photo-damage."
   },
   {
    "claim_id": "CLM-TEST-128",
@@ -701,26 +608,12 @@
    "exp_route": "automatic",
    "decision": "undetermined",
    "route": "human_review",
-   "fraud_score": 0.465,
+   "fraud_score": 0.235,
    "signals": [
     "amount_mismatch_minor",
-    "image_no_damage",
     "policy_recent"
    ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
-  },
-  {
-   "claim_id": "CLM-TEST-145",
-   "scenario": "covered_clean",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.1,
-   "signals": [
-    "high_amount"
-   ],
-   "explanation": "Revue humaine : high_amount, confiance faible ev-image-clm-test-145-photo-damage."
+   "explanation": "Revue humaine : amount_mismatch_minor, policy_recent, confiance faible ev-image-clm-test-144-photo-damage."
   },
   {
    "claim_id": "CLM-TEST-147",
@@ -751,29 +644,14 @@
    "explanation": "Revue humaine : amount_mismatch_minor, high_amount, confiance faible ev-image-clm-test-152-photo-damage."
   },
   {
-   "claim_id": "CLM-TEST-154",
-   "scenario": "covered_clean",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.1,
-   "signals": [
-    "high_amount"
-   ],
-   "explanation": "Revue humaine : high_amount, confiance faible ev-image-clm-test-154-photo-damage."
-  },
-  {
    "claim_id": "CLM-TEST-161",
    "scenario": "covered_clean",
    "exp_decision": "covered",
    "exp_route": "automatic",
    "decision": "undetermined",
    "route": "human_review",
-   "fraud_score": 0.3,
-   "signals": [
-    "image_no_damage"
-   ],
+   "fraud_score": 0.0,
+   "signals": [],
    "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
   },
   {
@@ -788,7 +666,7 @@
    "explanation": "Revue humaine : confiance faible ev-image-clm-test-171-photo-damage."
   },
   {
-   "claim_id": "CLM-TEST-172",
+   "claim_id": "CLM-TEST-175",
    "scenario": "covered_clean",
    "exp_decision": "covered",
    "exp_route": "automatic",
@@ -796,34 +674,7 @@
    "route": "human_review",
    "fraud_score": 0.0,
    "signals": [],
-   "explanation": "Revue humaine : confiance faible ev-image-clm-test-172-photo-damage."
-  },
-  {
-   "claim_id": "CLM-TEST-175",
-   "scenario": "covered_clean",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.3,
-   "signals": [
-    "image_no_damage"
-   ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
-  },
-  {
-   "claim_id": "CLM-TEST-177",
-   "scenario": "covered_noisy",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.37,
-   "signals": [
-    "amount_mismatch_minor",
-    "image_no_damage"
-   ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
+   "explanation": "Revue humaine : confiance faible ev-image-clm-test-175-photo-damage."
   },
   {
    "claim_id": "CLM-TEST-180",
@@ -861,17 +712,6 @@
     "high_amount"
    ],
    "explanation": "Revue humaine : late_declaration, amount_mismatch_minor, high_amount."
-  },
-  {
-   "claim_id": "CLM-TEST-185",
-   "scenario": "covered_clean",
-   "exp_decision": "covered",
-   "exp_route": "automatic",
-   "decision": "undetermined",
-   "route": "human_review",
-   "fraud_score": 0.0,
-   "signals": [],
-   "explanation": "Revue humaine : confiance faible ev-image-clm-test-185-photo-damage."
   },
   {
    "claim_id": "CLM-TEST-186",

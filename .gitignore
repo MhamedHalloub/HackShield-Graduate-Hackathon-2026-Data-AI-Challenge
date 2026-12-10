@@ -24,3 +24,4 @@ results/photos-preview/
 runs_vehide_train.log
 results_llm_arbiter.log
 yolo26n.pt
+eval/data/dev-photos/
