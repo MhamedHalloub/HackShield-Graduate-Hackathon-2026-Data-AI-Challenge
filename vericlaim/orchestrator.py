@@ -98,6 +98,23 @@ def build_store(claim: ClaimFile, opts: Options) -> tuple[EvidenceStore, list[di
     return store, stages, calls, regens
 
 
+def guard(rec: DecisionRecord, store: EvidenceStore, index: ClauseIndex,
+          retrieval: list[dict] | None = None) -> tuple[DecisionRecord, list[str]]:
+    """Last gate before a decision leaves: an invalid citation or a number the cited evidence does not
+    support means the decision cannot be verified, so it is replaced by a human review."""
+    errors = check_decision(rec, store, index, retrieval or [])
+    blocking = [e for e in errors if e.startswith(("citation_invalid", "unsupported"))]
+    if blocking:  # never let an unverifiable decision through
+        rec = rec.model_copy(update={
+            "decision": "undetermined", "route": "human_review", "needs_human_review": True,
+            "eligible_amount_eur": None, "confidence": 0.0,
+            "error_states": sorted(set(rec.error_states) | {ErrorState.CITATION_INVALID, ErrorState.NEEDS_HUMAN_REVIEW},
+                                   key=lambda s: s.value),
+            "explanation": "Decision rejetee : elle n'est pas verifiable. " + "; ".join(blocking[:3]),
+        })
+    return rec, errors
+
+
 def decide(store: EvidenceStore, index: ClauseIndex, opts: Options) -> tuple[DecisionRecord, list[str], list[dict], int, int]:
     """Blind part of the graph: only the EvidenceStore crosses this line."""
     rec, retrieval = arbiter.decide_rules(store, index)
@@ -113,16 +130,7 @@ def decide(store: EvidenceStore, index: ClauseIndex, opts: Options) -> tuple[Dec
         else:
             rec = rec.model_copy(update={"explanation": rec.explanation + " (arbitre LLM indisponible ou "
                                          "citations invalides apres regeneration : decision des regles)"})
-    errors = check_decision(rec, store, index, retrieval)
-    hard = [e for e in errors if e.startswith("citation_invalid")]
-    if hard:  # never let an unverifiable decision through
-        rec = rec.model_copy(update={
-            "decision": "undetermined", "route": "human_review", "needs_human_review": True,
-            "eligible_amount_eur": None, "confidence": 0.0,
-            "error_states": sorted(set(rec.error_states) | {ErrorState.CITATION_INVALID, ErrorState.NEEDS_HUMAN_REVIEW},
-                                   key=lambda s: s.value),
-            "explanation": "Decision rejetee : citations invalides. " + "; ".join(hard[:3]),
-        })
+    rec, errors = guard(rec, store, index, retrieval)
     return rec, errors, retrieval, calls, regen
 
 

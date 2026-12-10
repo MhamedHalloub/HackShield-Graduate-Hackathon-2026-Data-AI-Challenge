@@ -426,6 +426,31 @@ with tabs[3]:
         else:
             st.success(f"Les {len(dec.citations)} citations ont ete verifiees : elles existent, sont bien formees, "
                        "et chaque chiffre correspond a la preuve citee.")
+        with st.expander("Test anti-hallucination : et si le decideur mentait ?"):
+            st.caption("On modifie volontairement la decision ci-dessous, comme le ferait un modele d'IA qui "
+                       "hallucine, puis on la passe par le meme controle final que toutes les decisions.")
+            lie = st.radio("Mensonge a injecter", ["invent", "amount"], horizontal=True,
+                           format_func={"invent": "Citer une preuve qui n'existe pas",
+                                        "amount": "Annoncer un montant que rien ne justifie"}.get)
+            if st.button("Lancer le test"):
+                from vericlaim.orchestrator import guard
+                bad = dec.model_copy(deep=True)
+                if lie == "invent":
+                    bad.reasoning[0].citations.append("ev-photo-inventee-damage")
+                    bad.citations.append("ev-photo-inventee-damage")
+                    st.markdown("**Decision falsifiee :** l'etape 1 cite aussi `ev-photo-inventee-damage`.")
+                else:
+                    bad.reasoning[-1].statement += " Montant eligible : 12 345 EUR."
+                    bad.eligible_amount_eur = 12345.0
+                    st.markdown("**Decision falsifiee :** la derniere etape annonce *12 345 EUR a verser*.")
+                checked, errs = guard(bad, store, index(), res.retrieval)
+                for e in errs:
+                    st.code(e, language=None)
+                if any(e.startswith(("citation_invalid", "unsupported")) for e in errs):
+                    st.success("Bloque : la decision n'est pas verifiable, elle n'est pas appliquee. "
+                               "Le dossier part en revue humaine, sans montant.")
+                else:
+                    st.error("Non bloque.")
         st.subheader(f"Raisonnement detaille ({'regles' if dec.arbiter == 'rules' else 'LLM local'})")
         for n, s in enumerate(dec.reasoning, 1):
             st.markdown(f"**{n}.** {s.statement}")

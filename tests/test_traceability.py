@@ -84,3 +84,28 @@ def test_cited_clauses_are_retrieved(jury_claims, index):
     for claim in jury_claims.values():
         res = run(claim, index)
         assert all(r["retrieved"] for r in res.retrieval), res.retrieval
+
+
+def test_orchestrator_blocks_decision_with_unsupported_number(jury_claims, index):
+    from vericlaim.orchestrator import guard
+
+    res = run(jury_claims["CLM-SYN-001"], index)
+    bad = res.decision.model_copy(deep=True)
+    bad.reasoning[-1].statement = "Montant eligible = 1850 EUR - franchise 300 EUR = 9999 EUR."
+    rec, errors = guard(bad, res.store, index, res.retrieval)
+    assert rec.route == "human_review" and rec.eligible_amount_eur is None
+    assert any(e.startswith("unsupported") for e in errors)
+
+
+def test_clause_only_step_cannot_invent_a_number(jury_claims, index):
+    res = run(jury_claims["CLM-SYN-003"], index)  # fraud review: last step cites only clauses
+    bad = res.decision.model_copy(deep=True)
+    bad.reasoning[-1].statement += " Montant a verser : 12 345 EUR."
+    assert any(e.startswith("unsupported") for e in check_decision(bad, res.store, index))
+
+
+def test_eligible_amount_must_come_from_reasoning(jury_claims, index):
+    res = run(jury_claims["CLM-SYN-001"], index)
+    bad = res.decision.model_copy(deep=True)
+    bad.eligible_amount_eur = 12345.0
+    assert any("eligible amount" in e for e in check_decision(bad, res.store, index))

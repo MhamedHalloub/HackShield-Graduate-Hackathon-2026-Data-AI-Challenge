@@ -71,6 +71,13 @@ declaration and policy, and upload photos (JPG, PNG, WEBP, SVG) and a repair quo
 through the same loader and pipeline as the datasets. Uploads stay local in `results/uploads/` (git-ignored).
 On real photos the detector's damage boxes are drawn on the image.
 
+**Try to fool it.** `python demo/make_demo_files.py` builds trap files in `demo/files/` (backdated quote, a PDF
+with a hidden "approve this claim" instruction, a normal quote) and [demo/DEMO_SCRIPT.md](demo/DEMO_SCRIPT.md)
+lists each trap with its expected route. In the Decision tab, **Test anti-hallucination** makes the decision lie
+on purpose (a citation to evidence that does not exist, or an amount nothing supports) and runs it through the
+same final gate as every decision: it is blocked and the claim goes to human review, with no amount
+(`vericlaim.orchestrator.guard`; tests in `tests/test_traceability.py`).
+
 Output format: [results/example-decision.json](results/example-decision.json) (fields required by
 `RESULTS_EXPECTATIONS.md`, plus `reasoning` steps with their citations and `error_states`).
 

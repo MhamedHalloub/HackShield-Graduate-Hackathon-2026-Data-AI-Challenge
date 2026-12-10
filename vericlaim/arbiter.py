@@ -138,12 +138,18 @@ def decide_rules(store: EvidenceStore, index: ClauseIndex) -> tuple[DecisionReco
     att_issues = [i for i in store.issues if i.state in ATTACHMENT_STATES]
     gaps = []
     if not est:
-        gaps.append("devis de reparation exploitable")
+        gaps.append("un devis de reparation lisible")
     if not damaged:
-        gaps.append("photo montrant le dommage")
+        gaps.append("une photo montrant le dommage")
     if gaps or att_issues:
-        msg = ("Pieces manquantes ou inexploitables : " + ", ".join(gaps + [f"{i.source_ref or i.agent} "
-               f"({i.state.value})" for i in att_issues]) + ".")
+        _st = {"invalid_input": "invalide", "low_quality": "de qualite insuffisante", "extraction_failed": "illisible"}
+        parts = []
+        if gaps:
+            parts.append("Il manque " + " et ".join(gaps) + ".")
+        if att_issues:
+            parts.append("Pieces inexploitables : " + ", ".join(
+                f"{i.source_ref or i.agent} ({_st.get(i.state.value, i.state.value)})" for i in att_issues) + ".")
+        msg = " ".join(parts)
         b.step(msg, *[e.evidence_id for e in store.by_kind("image_damage")], est.evidence_id if est else None)
         b.step("La clause C-03 : une piece manquante ne prouve pas la fraude mais impose une revue humaine.",
                b.clause("C-03", "missing evidence requirement human review"))

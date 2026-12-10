@@ -370,6 +370,13 @@ def build():
                          LLM_ARB["traceability"]["decisions_with_invalid_citation"],
                          LLM_ARB["operations"]["regenerations_total"], f"{LLM_ARB['operations']['latency_p95_s']:.1f} s"]],
                        widths=[3.5 * cm, 3 * cm, 4.5 * cm, 3 * cm, 3 * cm]))
+        s.append(p(f"The LLM arbiter is close to the rules but less precise (automatic precision "
+                   f"{pct(LLM_ARB['automatic_precision'])} vs {pct(T['automatic_precision'])}) and about 1,000 times "
+                   f"slower, which is why the rules arbiter is the default. The LLM produced "
+                   f"{LLM_ARB['traceability']['decisions_with_unsupported_step']} reasoning step whose number was not "
+                   "supported by the cited evidence. That run predates a stricter final gate: an unsupported number now "
+                   "blocks the decision and sends the claim to human review, exactly like an invalid citation "
+                   "(test_orchestrator_blocks_decision_with_unsupported_number).", B))
 
     # 8 examples
     s.append(p("8. Examples: correct predictions, errors and false positives", H1))

@@ -28,3 +28,4 @@ eval/data/dev-photos/
 # local app data: uploaded claims and reviewer decisions may hold personal data
 results/uploads/
 results/reviews.jsonl
+demo/files/photo-reelle.jpg

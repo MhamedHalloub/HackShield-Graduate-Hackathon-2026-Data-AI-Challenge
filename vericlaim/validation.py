@@ -85,13 +85,19 @@ def check_decision(rec: DecisionRecord, store: EvidenceStore, index: ClauseIndex
     if support:
         for s in rec.reasoning:
             ev = [c for c in s.citations if EV_RE.match(c)]
-            if not ev:
-                continue
-            allowed = _evidence_numbers(store, ev)
+            if ev:
+                allowed, src = _evidence_numbers(store, ev), ev
+            else:  # a step that cites only clauses may only repeat numbers written in those clauses
+                cl = [index.get(c) for c in s.citations if c in index]
+                allowed, src = set().union(*[_numbers(f"{c.title} {c.text}") for c in cl if c]), s.citations
             stated = {n for n in _numbers(s.statement) if not (isinstance(n, float) and n < 10)}
             unsupported = [n for n in stated if n not in allowed]
             if unsupported:
-                errors.append(f"unsupported: step '{s.statement[:50]}...' states {unsupported} not found in {ev}")
+                errors.append(f"unsupported: step '{s.statement[:50]}...' states {unsupported} not found in {src}")
+        if rec.eligible_amount_eur:  # the amount paid must be the one the reasoning derives
+            derived = set().union(*[_numbers(s.statement) for s in rec.reasoning]) if rec.reasoning else set()
+            if float(rec.eligible_amount_eur) not in derived:
+                errors.append(f"unsupported: eligible amount {rec.eligible_amount_eur} appears in no reasoning step")
         for r in retrieval or []:
             if not r["retrieved"]:
                 errors.append(f"unsupported: clause {r['expected']} not retrieved for topic '{r['query']}'")
