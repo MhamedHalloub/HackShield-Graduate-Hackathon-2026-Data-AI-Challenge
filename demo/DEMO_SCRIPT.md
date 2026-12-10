@@ -15,7 +15,7 @@ Sidebar → **Jeu de dossiers: Cas jury**. The app opens on the **File de travai
 
 - Verdict card: **Couvert : 1 550 EUR a verser**, decision automatique.
 - Verdict card: the ✓ checks (citations, amount, dates, photo zone). Tab **Décision**: each step with its citations; "1 850 EUR − franchise 300 EUR = 1 550 EUR" points to the quote and the policy.
-- Say: *"Half of claims are settled like this, and when it decides alone it is right 98% of the time."*
+- Say: *"Four in ten claims are settled like this, and on the test set none was paid that should not have been."*
 
 ## 2. "Try to fool it" (3 min)
 
