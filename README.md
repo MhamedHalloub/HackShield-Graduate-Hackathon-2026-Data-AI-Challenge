@@ -13,21 +13,31 @@ verified citations and a draft letter.
 
 | Metric | Value |
 | --- | ---: |
-| Decision **and** route exactly right | **89.0 %** |
-| Decision right | 94.0 % |
-| Precision of automatic decisions | **98.1 %** |
+| Claims paid automatically that should not have been | **0 / 200** |
+| Precision of automatic decisions | **100 %** |
+| Claims settled automatically (no handler) | 42.5 % |
+| Decision **and** route exactly right | **80.0 %** |
+| Decision right | 86.0 % |
 | Fraud review: precision / recall / F1 | **1.00** / 0.67 / 0.81 (ROC-AUC of score 0.95) |
 | Decisions with an invalid citation | **0 / 200** |
 | Decisions with an unsupported reasoning step | 0 / 200 |
 | Perturbation bench (10 kinds × 25 claims) handled with an explained state | **100 %**, 0 crash |
 | Field extraction (amount / date) — damage detection on photos | 100 % / 100 % — 100 % |
-| Latency (rules, no LLM) mean / p95 | 13 ms / 15 ms per claim |
+| Latency (rules, no LLM) mean / p95 | 7 ms / 7 ms per claim |
 | Cost per claim (local) | ≈ 0 EUR |
+
+**Zone policy (leakage control).** A claim is paid automatically only if a photo confirms *where* the damage
+is; otherwise a handler confirms the zone first (`VERICLAIM_ZONE_POLICY=strict`, the default). Without this rule
+(`flag`: pay, but say the zone was not verified) the same test split gives 89.0 % decision + route, 98.1 %
+automatic precision and 52.5 % automation, but **2 zone-mismatch frauds are paid**. The rule was added after
+that leak was found on test, validated on two fresh check sets (`results/check-zone*`), then test was run once
+more (`results/test` strict, `results/test-flag`).
 
 **With real photos.** The damage detector is a YOLOv8s trained on VehiDE. On 1,161 held-out photos it reaches
 mAP50 0.487 and flags 87 % of damaged photos. With the same 200 test claims using real VehiDE photos instead of
-drawings: decision + route 77.5 %, automatic precision 97.7 % (960 px input with test-time augmentation,
-chosen on a separate dev split). Uncertain photos go to human review
+drawings: automatic precision 100 % with 0 wrong payouts, but only 12.5 % automated under the strict zone policy,
+because the detector finds damage but not the side of the car (flag policy: 77.5 % decision + route, 97.7 %
+automatic precision, 2 frauds paid). Side-of-car estimation is our first next step
 (`results/test-photos`, [docs/VISION.md](docs/VISION.md)).
 
 The four official cases (`data/synthetic-dataset`) are 4/4 correct with the required citations

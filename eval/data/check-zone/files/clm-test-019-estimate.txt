@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0019
+Vehicule: modele fictif VC-01
+Zone: aile avant gauche
+Total amount: 7750 EUR
+Estimate date: 2026-12-01

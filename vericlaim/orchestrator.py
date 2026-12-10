@@ -9,6 +9,7 @@ the end and produces a usable output (worst case: human review).
 """
 from __future__ import annotations
 
+import os
 import time
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
@@ -17,6 +18,8 @@ from typing import Any, Callable
 
 from . import arbiter, auditor, fraud, letter
 from .agents import document, form, image
+
+arbiter.ZONE_POLICY = os.environ.get("VERICLAIM_ZONE_POLICY", "strict")
 from .agents.base import AgentResult
 from .contract import ClauseIndex
 from .ingest import ClaimFile

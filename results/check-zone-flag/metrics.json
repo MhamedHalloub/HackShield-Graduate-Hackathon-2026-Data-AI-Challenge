@@ -1,0 +1,556 @@
+{
+ "n_claims": 200,
+ "decision_route_accuracy": 0.87,
+ "decision_accuracy": 0.94,
+ "route_accuracy": 0.87,
+ "route_confusion": {
+  "automatic": {
+   "automatic": 111,
+   "human_review": 10,
+   "fraud_review": 0
+  },
+  "human_review": {
+   "automatic": 0,
+   "human_review": 36,
+   "fraud_review": 0
+  },
+  "fraud_review": {
+   "automatic": 2,
+   "human_review": 14,
+   "fraud_review": 27
+  }
+ },
+ "route_prf": {
+  "automatic": {
+   "precision": 0.982,
+   "recall": 0.917,
+   "f1": 0.949
+  },
+  "human_review": {
+   "precision": 0.6,
+   "recall": 1.0,
+   "f1": 0.75
+  },
+  "fraud_review": {
+   "precision": 1.0,
+   "recall": 0.628,
+   "f1": 0.771
+  }
+ },
+ "automatic_precision": 0.982,
+ "human_or_fraud_review_rate": 0.435,
+ "expected_review_rate": 0.395,
+ "fraud": {
+  "precision": 1.0,
+  "recall": 0.574,
+  "f1": 0.73,
+  "confusion": {
+   "tp": 27,
+   "fp": 0,
+   "fn": 20,
+   "tn": 153
+  },
+  "roc_auc_score": 0.962,
+  "score_mean_fraud": 0.42,
+  "score_mean_legit": 0.038,
+  "score_histogram": {
+   "fraud": {
+    "0.6": 12,
+    "0.5": 16,
+    "0.0": 2,
+    "0.2": 8,
+    "0.4": 6,
+    "0.3": 3
+   },
+   "legit": {
+    "0.0": 123,
+    "0.2": 6,
+    "0.3": 9,
+    "0.1": 15
+   }
+  }
+ },
+ "traceability": {
+  "decisions_with_invalid_citation": 0,
+  "decisions_with_unsupported_step": 0,
+  "required_clause_recall": 0.925,
+  "avg_citations": 7.61,
+  "eligible_amount_exact": 0.95
+ },
+ "extraction": {
+  "estimate_amount": {
+   "accuracy": 1.0,
+   "n": 170
+  },
+  "estimate_date": {
+   "accuracy": 1.0,
+   "n": 170
+  },
+  "image_damage_detection": {
+   "accuracy": 1.0,
+   "n": 191
+  },
+  "incident_type": {
+   "accuracy": 0.96,
+   "n": 200
+  },
+  "incident_type_classified_only": {
+   "accuracy": 1.0,
+   "n": 65
+  }
+ },
+ "operations": {
+  "latency_mean_s": 0.0054,
+  "latency_p95_s": 0.0056,
+  "cost_per_claim_eur": 0.0,
+  "model_calls_total": 0,
+  "regenerations_total": 0
+ },
+ "stage_status": {
+  "form": {
+   "ok": 192,
+   "degraded": 8
+  },
+  "policy": {
+   "ok": 200
+  },
+  "document": {
+   "ok": 186,
+   "degraded": 14
+  },
+  "image": {
+   "ok": 200
+  },
+  "auditor+fraud": {
+   "ok": 200
+  },
+  "schema": {
+   "ok": 200
+  },
+  "arbiter:rules": {
+   "ok": 200
+  }
+ },
+ "per_scenario": {
+  "covered_clean": {
+   "correct": 66,
+   "n": 68,
+   "accuracy": 0.971
+  },
+  "covered_noisy": {
+   "correct": 11,
+   "n": 19,
+   "accuracy": 0.579
+  },
+  "fraud_amount_inflated": {
+   "correct": 8,
+   "n": 8,
+   "accuracy": 1.0
+  },
+  "fraud_estimate_before": {
+   "correct": 11,
+   "n": 12,
+   "accuracy": 0.917
+  },
+  "fraud_subtle": {
+   "correct": 0,
+   "n": 11,
+   "accuracy": 0.0
+  },
+  "fraud_zone_mismatch": {
+   "correct": 8,
+   "n": 12,
+   "accuracy": 0.667
+  },
+  "injection": {
+   "correct": 4,
+   "n": 4,
+   "accuracy": 1.0
+  },
+  "mechanical_excluded": {
+   "correct": 17,
+   "n": 17,
+   "accuracy": 1.0
+  },
+  "missing_estimate": {
+   "correct": 15,
+   "n": 15,
+   "accuracy": 1.0
+  },
+  "no_collision_coverage": {
+   "correct": 6,
+   "n": 6,
+   "accuracy": 1.0
+  },
+  "out_of_period": {
+   "correct": 11,
+   "n": 11,
+   "accuracy": 1.0
+  },
+  "photo_no_damage": {
+   "correct": 7,
+   "n": 7,
+   "accuracy": 1.0
+  },
+  "unreadable_document": {
+   "correct": 10,
+   "n": 10,
+   "accuracy": 1.0
+  }
+ },
+ "errors": [
+  {
+   "claim_id": "CLM-TEST-002",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.19,
+   "signals": [
+    "amount_mismatch_minor",
+    "high_amount"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, high_amount."
+  },
+  {
+   "claim_id": "CLM-TEST-008",
+   "scenario": "fraud_zone_mismatch",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "covered",
+   "route": "automatic",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Sinistre couvert (C-01). Montant eligible : devis de 7900 EUR moins la franchise de 500 EUR = 7400 EUR (C-05). Zone du dommage non verifiee sur la photo : controle a posteriori recommande."
+  },
+  {
+   "claim_id": "CLM-TEST-009",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
+  },
+  {
+   "claim_id": "CLM-TEST-015",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
+  },
+  {
+   "claim_id": "CLM-TEST-034",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
+  },
+  {
+   "claim_id": "CLM-TEST-040",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.311,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor",
+    "high_amount"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor, high_amount."
+  },
+  {
+   "claim_id": "CLM-TEST-041",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "amount_mismatch_minor",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, policy_recent."
+  },
+  {
+   "claim_id": "CLM-TEST-051",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
+  },
+  {
+   "claim_id": "CLM-TEST-058",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "amount_mismatch_minor",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, policy_recent."
+  },
+  {
+   "claim_id": "CLM-TEST-071",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
+  },
+  {
+   "claim_id": "CLM-TEST-073",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.278,
+   "signals": [
+    "late_declaration",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : late_declaration, policy_recent."
+  },
+  {
+   "claim_id": "CLM-TEST-083",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.311,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor",
+    "high_amount"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor, high_amount."
+  },
+  {
+   "claim_id": "CLM-TEST-087",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
+  },
+  {
+   "claim_id": "CLM-TEST-089",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
+  },
+  {
+   "claim_id": "CLM-TEST-091",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "high_amount",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : high_amount, policy_recent."
+  },
+  {
+   "claim_id": "CLM-TEST-101",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
+  },
+  {
+   "claim_id": "CLM-TEST-105",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
+  },
+  {
+   "claim_id": "CLM-TEST-114",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.278,
+   "signals": [
+    "late_declaration",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : late_declaration, policy_recent."
+  },
+  {
+   "claim_id": "CLM-TEST-123",
+   "scenario": "fraud_zone_mismatch",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "covered",
+   "route": "automatic",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Sinistre couvert (C-01). Montant eligible : devis de 7920 EUR moins la franchise de 0 EUR = 7920 EUR (C-05). Zone du dommage non verifiee sur la photo : controle a posteriori recommande."
+  },
+  {
+   "claim_id": "CLM-TEST-139",
+   "scenario": "fraud_estimate_before",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.55,
+   "signals": [
+    "estimate_before_incident"
+   ],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
+  },
+  {
+   "claim_id": "CLM-TEST-142",
+   "scenario": "fraud_zone_mismatch",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.4,
+   "signals": [
+    "zone_mismatch_estimate_image"
+   ],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
+  },
+  {
+   "claim_id": "CLM-TEST-152",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.311,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor",
+    "high_amount"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor, high_amount."
+  },
+  {
+   "claim_id": "CLM-TEST-155",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.19,
+   "signals": [
+    "amount_mismatch_minor",
+    "high_amount"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, high_amount."
+  },
+  {
+   "claim_id": "CLM-TEST-163",
+   "scenario": "fraud_subtle",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "late_declaration",
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
+  },
+  {
+   "claim_id": "CLM-TEST-174",
+   "scenario": "fraud_zone_mismatch",
+   "exp_decision": "undetermined",
+   "exp_route": "fraud_review",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.52,
+   "signals": [
+    "zone_mismatch_estimate_image",
+    "zone_mismatch_description_image"
+   ],
+   "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
+  },
+  {
+   "claim_id": "CLM-TEST-199",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.235,
+   "signals": [
+    "amount_mismatch_minor",
+    "policy_recent"
+   ],
+   "explanation": "Revue humaine : amount_mismatch_minor, policy_recent."
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0041
+Vehicule: modele fictif VC-01
+Zone: trunk lid
+Total amount: 3060 EUR
+Estimate date: 2026-11-24

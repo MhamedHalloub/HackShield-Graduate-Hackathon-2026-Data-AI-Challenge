@@ -360,18 +360,47 @@ def build():
                        widths=[4 * cm, 3 * cm, 3.4 * cm, 3 * cm, 3 * cm]))
         s.append(p("Real photos lower accuracy mainly by sending more clean claims to human review when the detector "
                    "is unsure; precision of automatic decisions stays high.", B))
+    s.append(p("Leakage control: no automatic payment without a located photo", H2))
+    s.append(p("On the test split, the only fraud claims paid automatically were two zone-mismatch frauds "
+               "(quote for one side of the car, damage on another). Their photo showed damage but not where: the "
+               "drawing had no zone label, and real photos never carry one. With nothing to compare, the auditor saw "
+               "no contradiction. Dev never contained this case, so tuning could not catch it. We added a policy "
+               "(VERICLAIM_ZONE_POLICY): <b>strict</b> (default) pays automatically only when a photo confirms the "
+               "damaged zone, otherwise a handler confirms the zone; <b>flag</b> pays but states that the zone was "
+               "not verified. Because the problem was found on test, we validated the rule on two fresh 200-claim "
+               "check sets (new seed, same shift; real photos taken from the VehiDE val split) before running the "
+               "test split once more. Accuracy falls because the labels expect these claims to be paid "
+               "automatically; what the strict policy buys is zero wrong automatic payments.", B))
+    zrows = [["Set (200 claims)", "Policy", "Decision+route", "Precision automatic", "Automated", "Wrong automatic payouts"]]
+    for label, base in [("check, drawings", "check-zone"), ("check, real photos", "check-zone-photos"),
+                        ("test, drawings", "test"), ("test, real photos", "test-photos")]:
+        for pol in ("flag", "strict"):
+            name = f"{base}-{pol}" if (base.startswith("check") or pol == "flag") else base
+            m = load(name)
+            if not m:
+                continue
+            rows_ = json.loads((ROOT / "results" / name / "rows.json").read_text(encoding="utf-8"))
+            wrong = sum(1 for r in rows_ if r["route"] == "automatic" and r["exp_route"] != "automatic")
+            zrows.append([label, pol, pct(m["decision_route_accuracy"]), pct(m["automatic_precision"]),
+                          pct(1 - m["human_or_fraud_review_rate"]), wrong])
+    s.append(table(zrows, widths=[3.4 * cm, 1.6 * cm, 2.6 * cm, 3 * cm, 2.4 * cm, 3.6 * cm]))
+    s.append(p("On real photos the strict policy leaves little automation, because the detector finds the damage but "
+               "not the side of the car. Estimating the viewpoint of a photo is therefore our first next step; an "
+               "insurer can also choose the flag policy, for example below an amount threshold.", B))
+
     if LLM_ARB:
-        s.append(p("Ablation: local LLM arbiter (same test split, no tuning)", H2))
+        TF = load("test-flag") or T
+        s.append(p("Ablation: local LLM arbiter (same test split, no tuning, both under the flag zone policy)", H2))
         s.append(table([["Arbiter", "Decision+route", "Invalid citations after validation", "Regenerations",
                          "Latency p95"],
-                        ["rules", pct(T["decision_route_accuracy"]), T["traceability"]["decisions_with_invalid_citation"],
-                         T["operations"]["regenerations_total"], f"{T['operations']['latency_p95_s']:.3f} s"],
+                        ["rules", pct(TF["decision_route_accuracy"]), TF["traceability"]["decisions_with_invalid_citation"],
+                         TF["operations"]["regenerations_total"], f"{TF['operations']['latency_p95_s']:.3f} s"],
                         ["LLM (qwen2.5-7B)", pct(LLM_ARB["decision_route_accuracy"]),
                          LLM_ARB["traceability"]["decisions_with_invalid_citation"],
                          LLM_ARB["operations"]["regenerations_total"], f"{LLM_ARB['operations']['latency_p95_s']:.1f} s"]],
                        widths=[3.5 * cm, 3 * cm, 4.5 * cm, 3 * cm, 3 * cm]))
         s.append(p(f"The LLM arbiter is close to the rules but less precise (automatic precision "
-                   f"{pct(LLM_ARB['automatic_precision'])} vs {pct(T['automatic_precision'])}) and about 1,000 times "
+                   f"{pct(LLM_ARB['automatic_precision'])} vs {pct(TF['automatic_precision'])}) and about 1,000 times "
                    f"slower, which is why the rules arbiter is the default. The LLM produced "
                    f"{LLM_ARB['traceability']['decisions_with_unsupported_step']} reasoning step whose number was not "
                    "supported by the cited evidence. That run predates a stricter final gate: an unsupported number now "
@@ -464,7 +493,9 @@ def build():
         "comparison now decides on the left/right axis first.",
         "<b>Fraud vs. exclusion</b>: an excluded claim with suspicious documents has no payout at stake; we keep the "
         "signals in the store for audit but route it as a plain refusal.",
-        "Next steps: zero-shot classifier (bart-large-mnli) as fallback for unseen wording; hybrid dense+BM25 "
+        "<b>Leakage on unlocated photos</b>: two zone-mismatch frauds were paid automatically on test because the "
+        "photo did not say where the damage was. Fixed with the strict zone policy, validated on fresh check sets.",
+        "Next steps: viewpoint (side of car) estimation on real photos, to restore automation under the strict policy; zero-shot classifier (bart-large-mnli) as fallback for unseen wording; hybrid dense+BM25 "
         "retrieval with reranker for long real contracts; learn fraud weights from labelled history with "
         "calibration; side-of-vehicle estimation on real photos; Whisper for audio declarations; persistence "
         "(Supabase) and tracing (Langfuse); LLM-as-judge comparative evaluation of letters.",

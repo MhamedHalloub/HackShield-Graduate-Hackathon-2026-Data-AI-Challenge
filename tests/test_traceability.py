@@ -120,3 +120,22 @@ def test_blocked_decision_keeps_fraud_referral(jury_claims, index):
     bad.citations.append("ev-image-hallucinated")
     rec, _ = guard(bad, res.store, index, res.retrieval)
     assert rec.route == "fraud_review" and rec.eligible_amount_eur is None
+
+
+def test_no_automatic_payment_when_photo_zone_is_unknown(jury_claims, index):
+    res = run(jury_claims["CLM-SYN-001"], index)
+    assert res.decision.route == "automatic"  # the drawing says which side is damaged
+    store = res.store.model_copy(deep=True)
+    for e in store.evidences:
+        if e.attributes.get("kind") == "image_damage":
+            e.attributes["sides"], e.attributes["zone"] = [], ""
+    rec, _ = arbiter.decide_rules(store, index)
+    assert rec.route == "human_review" and rec.eligible_amount_eur is None
+    assert check_decision(rec, store, index) == []
+    old = arbiter.ZONE_POLICY
+    try:
+        arbiter.ZONE_POLICY = "flag"
+        rec, _ = arbiter.decide_rules(store, index)
+        assert rec.route == "automatic" and "non verifiee" in rec.explanation
+    finally:
+        arbiter.ZONE_POLICY = old

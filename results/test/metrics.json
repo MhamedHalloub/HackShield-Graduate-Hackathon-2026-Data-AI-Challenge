@@ -1,12 +1,12 @@
 {
  "n_claims": 200,
- "decision_route_accuracy": 0.89,
- "decision_accuracy": 0.94,
- "route_accuracy": 0.89,
+ "decision_route_accuracy": 0.8,
+ "decision_accuracy": 0.86,
+ "route_accuracy": 0.8,
  "route_confusion": {
   "automatic": {
-   "automatic": 103,
-   "human_review": 10,
+   "automatic": 85,
+   "human_review": 28,
    "fraud_review": 0
   },
   "human_review": {
@@ -15,21 +15,21 @@
    "fraud_review": 0
   },
   "fraud_review": {
-   "automatic": 2,
-   "human_review": 10,
+   "automatic": 0,
+   "human_review": 12,
    "fraud_review": 33
   }
  },
  "route_prf": {
   "automatic": {
-   "precision": 0.981,
-   "recall": 0.912,
-   "f1": 0.945
+   "precision": 1.0,
+   "recall": 0.752,
+   "f1": 0.859
   },
   "human_review": {
-   "precision": 0.677,
+   "precision": 0.512,
    "recall": 1.0,
-   "f1": 0.808
+   "f1": 0.677
   },
   "fraud_review": {
    "precision": 1.0,
@@ -37,8 +37,8 @@
    "f1": 0.846
   }
  },
- "automatic_precision": 0.981,
- "human_or_fraud_review_rate": 0.475,
+ "automatic_precision": 1.0,
+ "human_or_fraud_review_rate": 0.575,
  "expected_review_rate": 0.435,
  "fraud": {
   "precision": 1.0,
@@ -72,9 +72,9 @@
  "traceability": {
   "decisions_with_invalid_citation": 0,
   "decisions_with_unsupported_step": 0,
-  "required_clause_recall": 0.925,
-  "avg_citations": 7.5,
-  "eligible_amount_exact": 0.955
+  "required_clause_recall": 0.835,
+  "avg_citations": 7.3,
+  "eligible_amount_exact": 0.865
  },
  "extraction": {
   "estimate_amount": {
@@ -99,8 +99,8 @@
   }
  },
  "operations": {
-  "latency_mean_s": 0.0128,
-  "latency_p95_s": 0.0138,
+  "latency_mean_s": 0.0068,
+  "latency_p95_s": 0.007,
   "cost_per_claim_eur": 0.0,
   "model_calls_total": 0,
   "regenerations_total": 0
@@ -132,14 +132,14 @@
  },
  "per_scenario": {
   "covered_clean": {
-   "correct": 55,
+   "correct": 40,
    "n": 57,
-   "accuracy": 0.965
+   "accuracy": 0.702
   },
   "covered_noisy": {
-   "correct": 16,
+   "correct": 13,
    "n": 23,
-   "accuracy": 0.696
+   "accuracy": 0.565
   },
   "fraud_amount_inflated": {
    "correct": 17,
@@ -294,6 +294,41 @@
    "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
   },
   {
+   "claim_id": "CLM-TEST-058",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.15,
+   "signals": [
+    "late_declaration"
+   ],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
+   "claim_id": "CLM-TEST-061",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
+   "claim_id": "CLM-TEST-065",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
    "claim_id": "CLM-TEST-070",
    "scenario": "covered_noisy",
    "exp_decision": "covered",
@@ -306,6 +341,17 @@
     "policy_recent"
    ],
    "explanation": "Revue humaine : amount_mismatch_minor, policy_recent."
+  },
+  {
+   "claim_id": "CLM-TEST-078",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
   },
   {
    "claim_id": "CLM-TEST-083",
@@ -336,6 +382,17 @@
    "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
   },
   {
+   "claim_id": "CLM-TEST-087",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
    "claim_id": "CLM-TEST-089",
    "scenario": "mechanical_excluded",
    "exp_decision": "not_covered",
@@ -351,11 +408,22 @@
    "scenario": "fraud_zone_mismatch",
    "exp_decision": "undetermined",
    "exp_route": "fraud_review",
-   "decision": "covered",
-   "route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
    "fraud_score": 0.0,
    "signals": [],
-   "explanation": "Sinistre couvert (C-01). Montant eligible : devis de 1790 EUR moins la franchise de 750 EUR = 1040 EUR (C-05)."
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
+   "claim_id": "CLM-TEST-103",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
   },
   {
    "claim_id": "CLM-TEST-112",
@@ -383,6 +451,28 @@
     "amount_mismatch_minor"
    ],
    "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
+  },
+  {
+   "claim_id": "CLM-TEST-118",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
+   "claim_id": "CLM-TEST-128",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
   },
   {
    "claim_id": "CLM-TEST-130",
@@ -414,6 +504,28 @@
    "explanation": "Revue humaine : amount_mismatch_minor, policy_recent."
   },
   {
+   "claim_id": "CLM-TEST-143",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
+   "claim_id": "CLM-TEST-147",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
    "claim_id": "CLM-TEST-148",
    "scenario": "fraud_subtle",
    "exp_decision": "undetermined",
@@ -428,6 +540,17 @@
    "explanation": "Revue humaine : late_declaration, amount_mismatch_minor."
   },
   {
+   "claim_id": "CLM-TEST-155",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
    "claim_id": "CLM-TEST-156",
    "scenario": "fraud_amount_inflated",
    "exp_decision": "undetermined",
@@ -439,6 +562,28 @@
     "amount_mismatch_major"
    ],
    "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
+  },
+  {
+   "claim_id": "CLM-TEST-163",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
+   "claim_id": "CLM-TEST-164",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
   },
   {
    "claim_id": "CLM-TEST-169",
@@ -470,15 +615,37 @@
    "explanation": "Revue humaine : amount_mismatch_minor, high_amount, policy_recent."
   },
   {
+   "claim_id": "CLM-TEST-171",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
    "claim_id": "CLM-TEST-178",
    "scenario": "fraud_zone_mismatch",
    "exp_decision": "undetermined",
    "exp_route": "fraud_review",
-   "decision": "covered",
-   "route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
    "fraud_score": 0.0,
    "signals": [],
-   "explanation": "Sinistre couvert (C-01). Montant eligible : devis de 2980 EUR moins la franchise de 0 EUR = 2980 EUR (C-05)."
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
+   "claim_id": "CLM-TEST-180",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
   },
   {
    "claim_id": "CLM-TEST-181",
@@ -490,6 +657,43 @@
    "fraud_score": 0.0,
    "signals": [],
    "explanation": "Dossier incomplet : decision impossible sans type de sinistre."
+  },
+  {
+   "claim_id": "CLM-TEST-185",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.0,
+   "signals": [],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
+   "claim_id": "CLM-TEST-190",
+   "scenario": "covered_clean",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.1,
+   "signals": [
+    "high_amount"
+   ],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
+  },
+  {
+   "claim_id": "CLM-TEST-192",
+   "scenario": "covered_noisy",
+   "exp_decision": "covered",
+   "exp_route": "automatic",
+   "decision": "undetermined",
+   "route": "human_review",
+   "fraud_score": 0.1,
+   "signals": [
+    "amount_mismatch_minor"
+   ],
+   "explanation": "Revue humaine : zone du dommage non verifiable sur la photo ; le gestionnaire confirme la zone avant reglement."
   }
  ],
  "perturbations": {

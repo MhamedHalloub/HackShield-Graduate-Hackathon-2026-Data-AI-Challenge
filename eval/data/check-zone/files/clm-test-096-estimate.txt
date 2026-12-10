@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0096
+Vehicule: modele fictif VC-01
+Zone: moteur
+Total amount: 2950 EUR
+Estimate date: 2026-11-05

@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0187
+Vehicule: modele fictif VC-01
+Zone: front bumper
+Montant total TTC: 1 510,00 EUR
+Date du devis: 22/11/2026

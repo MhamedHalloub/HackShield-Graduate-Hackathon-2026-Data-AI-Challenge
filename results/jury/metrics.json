@@ -79,7 +79,7 @@
   "incident_type_classified_only": null
  },
  "operations": {
-  "latency_mean_s": 0.0056,
+  "latency_mean_s": 0.0055,
   "latency_p95_s": 0.0121,
   "cost_per_claim_eur": 0.0,
   "model_calls_total": 0,

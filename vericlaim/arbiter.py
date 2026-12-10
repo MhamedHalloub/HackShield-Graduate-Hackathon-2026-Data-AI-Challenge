@@ -58,6 +58,12 @@ class _Builder:
             error_states=list(errors), arbiter="rules")
 
 
+# Photo zone policy for automatic payments. "strict": a covered claim is paid automatically only if a photo
+# confirms WHERE the damage is (otherwise a zone-mismatch fraud cannot be seen). "flag": pay, but say the zone
+# was not verified and lower the confidence. Set by the orchestrator (VERICLAIM_ZONE_POLICY).
+ZONE_POLICY = "strict"
+
+
 def decide_rules(store: EvidenceStore, index: ClauseIndex) -> tuple[DecisionRecord, list[dict]]:
     b = _Builder(store, index)
     g = store.first
@@ -169,7 +175,21 @@ def decide_rules(store: EvidenceStore, index: ClauseIndex) -> tuple[DecisionReco
         return b.record("undetermined", "human_review", "Revue humaine : " + ", ".join(reasons) + ".", 0.6,
                         errors=review), b.retrieval
 
-    # 7. covered: eligible = documented repair amount - deductible (C-05)
+    # 7. the photo must confirm where the damage is, or a zone-mismatch fraud is invisible
+    located = [e for e in damaged if e.attributes.get("sides")]
+    est_zone = g("estimate_zone")
+    if not located and ZONE_POLICY == "strict":
+        msg = ("La photo montre un dommage mais pas sa position sur le vehicule : impossible de verifier "
+               "qu'il correspond a la zone " + (f"du devis ({est_zone.attributes['text']})" if est_zone else "declaree")
+               + ". Un fait non verifie ne declenche pas de paiement automatique.")
+        b.step(msg, *[e.evidence_id for e in damaged], est_zone.evidence_id if est_zone else None)
+        b.step("La clause C-03 : une preuve insuffisante impose une revue humaine avant reglement.",
+               b.clause("C-03", "missing evidence requirement human review"))
+        return b.record("undetermined", "human_review", "Revue humaine : zone du dommage non verifiable sur la "
+                        "photo ; le gestionnaire confirme la zone avant reglement.", 0.6, risk="low",
+                        errors=review), b.retrieval
+
+    # 8. covered: eligible = documented repair amount - deductible (C-05)
     amount = est.attributes["amount_eur"]
     decl = g("declared_amount")
     basis = min(amount, decl.attributes["amount_eur"]) if decl else amount
@@ -181,8 +201,12 @@ def decide_rules(store: EvidenceStore, index: ClauseIndex) -> tuple[DecisionReco
     b.step(f"Montant eligible = {basis:.0f} EUR - franchise {deductible:.0f} EUR = {eligible:.0f} EUR.",
            est.evidence_id, ded.evidence_id if ded else None, b.clause("C-05", "deductible subtracted covered claim"))
     conf = min(e.confidence for e in [est, best_photo, itype, inc])
+    note = ""
+    if not located:  # ZONE_POLICY == "flag"
+        conf = min(conf, 0.7)
+        note = " Zone du dommage non verifiee sur la photo : controle a posteriori recommande."
     return b.record("covered", "automatic", f"Sinistre couvert (C-01). Montant eligible : devis de {basis:.0f} EUR "
-                    f"moins la franchise de {deductible:.0f} EUR = {eligible:.0f} EUR (C-05).",
+                    f"moins la franchise de {deductible:.0f} EUR = {eligible:.0f} EUR (C-05).{note}",
                     min(0.97, conf), eligible=eligible), b.retrieval
 
 
@@ -205,7 +229,7 @@ SYSTEM = (
     "contract clauses. Every reasoning step MUST cite evidence ids (ev-...) and/or clause ids (C-..) that "
     "appear in the input. Never invent an id. Rules: an exclusion clause leads to not_covered; material "
     "contradictions or fraud score >= 0.5 lead to fraud_review (never accuse); missing or unusable evidence "
-    "leads to human_review (C-03); a covered claim pays the repair estimate minus the deductible (C-05)."
+    "leads to human_review (C-03), including a damage photo whose zone on the car is unknown; a covered claim pays the repair estimate minus the deductible (C-05)."
 )
 
 

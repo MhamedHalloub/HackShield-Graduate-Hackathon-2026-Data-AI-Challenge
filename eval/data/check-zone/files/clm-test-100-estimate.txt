@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0100
+Vehicule: modele fictif VC-01
+Zone: aile avant gauche
+Montant total TTC: 1 170,00 EUR
+Date du devis: 20/11/2026

@@ -1,0 +1,3100 @@
+[
+ {
+  "claim_id": "CLM-TEST-001",
+  "policy_id": "POL-TEST-001",
+  "declared_at": "2026-11-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "collision",
+   "description": "Collision frontale legere dans un embouteillage."
+  },
+  "estimated_amount_eur": 3530.0,
+  "attachments": [
+   "files/clm-test-001-photo.svg",
+   "files/clm-test-001-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-002",
+  "policy_id": "POL-TEST-002",
+  "declared_at": "2026-11-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "type": "collision",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 10020.0,
+  "attachments": [
+   "files/clm-test-002-photo.svg",
+   "files/clm-test-002-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-003",
+  "policy_id": "POL-TEST-003",
+  "declared_at": "2026-11-24T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 6760.0,
+  "attachments": [
+   "files/clm-test-003-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-004",
+  "policy_id": "POL-TEST-004",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-10",
+   "type": "collision",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 1130.0,
+  "attachments": [
+   "files/clm-test-004-photo.svg",
+   "files/clm-test-004-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-005",
+  "policy_id": "POL-TEST-005",
+  "declared_at": "2026-11-10T10:00:00Z",
+  "incident": {
+   "date": "2026-11-09",
+   "type": "collision",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 3900.0,
+  "attachments": [
+   "files/clm-test-005-photo.svg",
+   "files/clm-test-005-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-006",
+  "policy_id": "POL-TEST-006",
+  "declared_at": "2026-11-14T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "type": "collision",
+   "description": "Choc lateral gauche lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 1070.0,
+  "attachments": [
+   "files/clm-test-006-photo.svg",
+   "files/clm-test-006-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-007",
+  "policy_id": "POL-TEST-007",
+  "declared_at": "2026-11-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-10",
+   "type": "collision",
+   "description": "Bumped into the car ahead in a traffic jam."
+  },
+  "estimated_amount_eur": 13050.0,
+  "attachments": [
+   "files/clm-test-007-photo.svg",
+   "files/clm-test-007-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-008",
+  "policy_id": "POL-TEST-008",
+  "declared_at": "2026-11-09T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 7900.0,
+  "attachments": [
+   "files/clm-test-008-photo.svg",
+   "files/clm-test-008-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-009",
+  "policy_id": "POL-TEST-009",
+  "declared_at": "2026-12-21T10:00:00Z",
+  "incident": {
+   "date": "2026-11-02",
+   "type": "collision",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 3080.0,
+  "attachments": [
+   "files/clm-test-009-photo.svg",
+   "files/clm-test-009-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-010",
+  "policy_id": "POL-TEST-010",
+  "declared_at": "2026-11-14T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "type": "mechanical_failure",
+   "description": "Casse de la boite de vitesse sur autoroute."
+  },
+  "estimated_amount_eur": 760.0,
+  "attachments": [
+   "files/clm-test-010-photo.svg",
+   "files/clm-test-010-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-011",
+  "policy_id": "POL-TEST-011",
+  "declared_at": "2026-11-19T10:00:00Z",
+  "incident": {
+   "date": "2026-11-15",
+   "type": "collision",
+   "description": "Accrochage sur le flanc gauche dans un parking."
+  },
+  "estimated_amount_eur": 570.0,
+  "attachments": [
+   "files/clm-test-011-photo.svg",
+   "files/clm-test-011-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-012",
+  "policy_id": "POL-TEST-012",
+  "declared_at": "2026-11-25T10:00:00Z",
+  "incident": {
+   "date": "2026-11-25",
+   "type": "collision",
+   "description": "Vehicule percute a l'arriere a un feu rouge."
+  },
+  "estimated_amount_eur": 730.0,
+  "attachments": [
+   "files/clm-test-012-photo.svg",
+   "files/clm-test-012-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-013",
+  "policy_id": "POL-TEST-013",
+  "declared_at": "2026-11-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-16",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 1130.0,
+  "attachments": [
+   "files/clm-test-013-photo.svg",
+   "files/clm-test-013-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-014",
+  "policy_id": "POL-TEST-014",
+  "declared_at": "2026-11-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-22",
+   "type": "collision",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 4090.0,
+  "attachments": [
+   "files/clm-test-014-photo.svg",
+   "files/clm-test-014-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-015",
+  "policy_id": "POL-TEST-015",
+  "declared_at": "2027-01-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-11",
+   "description": "Choc lateral gauche lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 1840.0,
+  "attachments": [
+   "files/clm-test-015-photo.svg",
+   "files/clm-test-015-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-016",
+  "policy_id": "POL-TEST-016",
+  "declared_at": "2026-11-21T10:00:00Z",
+  "incident": {
+   "date": "2026-11-19",
+   "type": "collision",
+   "description": "Choc lateral gauche lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 1140.0,
+  "attachments": [
+   "files/clm-test-016-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-017",
+  "policy_id": "POL-TEST-017",
+  "declared_at": "2026-11-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 3440.0,
+  "attachments": [
+   "files/clm-test-017-photo.svg",
+   "files/clm-test-017-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-018",
+  "policy_id": "POL-TEST-018",
+  "declared_at": "2026-11-07T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "type": "collision",
+   "description": "Rear-ended at a traffic light."
+  },
+  "estimated_amount_eur": 1640.0,
+  "attachments": [
+   "files/clm-test-018-photo.svg",
+   "files/clm-test-018-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-019",
+  "policy_id": "POL-TEST-019",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "type": "collision",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 7750.0,
+  "attachments": [
+   "files/clm-test-019-photo.svg",
+   "files/clm-test-019-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-020",
+  "policy_id": "POL-TEST-020",
+  "declared_at": "2026-11-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-21",
+   "description": "Choc arriere en marche arriere."
+  },
+  "estimated_amount_eur": 1810.0,
+  "attachments": [
+   "files/clm-test-020-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-021",
+  "policy_id": "POL-TEST-021",
+  "declared_at": "2026-11-07T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "type": "collision",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 7660.0,
+  "attachments": [
+   "files/clm-test-021-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-022",
+  "policy_id": "POL-TEST-022",
+  "declared_at": "2026-11-23T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "type": "collision",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 930.0,
+  "attachments": [
+   "files/clm-test-022-photo.svg",
+   "files/clm-test-022-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-023",
+  "policy_id": "POL-TEST-023",
+  "declared_at": "2026-11-05T10:00:00Z",
+  "incident": {
+   "date": "2026-11-02",
+   "type": "collision",
+   "description": "Vehicule percute a l'arriere a un feu rouge."
+  },
+  "estimated_amount_eur": 1460.0,
+  "attachments": [
+   "files/clm-test-023-photo.svg",
+   "files/clm-test-023-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-024",
+  "policy_id": "POL-TEST-024",
+  "declared_at": "2026-11-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-09",
+   "description": "Choc arriere en marche arriere."
+  },
+  "estimated_amount_eur": 5490.0,
+  "attachments": [
+   "files/clm-test-024-photo.svg",
+   "files/clm-test-024-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-025",
+  "policy_id": "POL-TEST-025",
+  "declared_at": "2026-11-30T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "type": "collision",
+   "description": "Front impact at low speed."
+  },
+  "estimated_amount_eur": 860.0,
+  "attachments": [
+   "files/clm-test-025-photo.svg",
+   "files/clm-test-025-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-026",
+  "policy_id": "POL-TEST-026",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-24",
+   "type": "collision",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 3920.0,
+  "attachments": [
+   "files/clm-test-026-photo.svg",
+   "files/clm-test-026-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-027",
+  "policy_id": "POL-TEST-027",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-09",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 8470.0,
+  "attachments": [
+   "files/clm-test-027-photo.svg",
+   "files/clm-test-027-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-028",
+  "policy_id": "POL-TEST-028",
+  "declared_at": "2026-11-14T10:00:00Z",
+  "incident": {
+   "date": "2026-11-11",
+   "type": "collision",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 5720.0,
+  "attachments": [
+   "files/clm-test-028-photo.svg",
+   "files/clm-test-028-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-029",
+  "policy_id": "POL-TEST-029",
+  "declared_at": "2026-11-24T10:00:00Z",
+  "incident": {
+   "date": "2026-11-24",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 2310.0,
+  "attachments": [
+   "files/clm-test-029-photo.svg",
+   "files/clm-test-029-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-030",
+  "policy_id": "POL-TEST-030",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 8330.0,
+  "attachments": [
+   "files/clm-test-030-photo.svg",
+   "files/clm-test-030-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-031",
+  "policy_id": "POL-TEST-031",
+  "declared_at": "2026-11-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-15",
+   "type": "collision",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 7660.0,
+  "attachments": [
+   "files/clm-test-031-photo.svg",
+   "files/clm-test-031-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-032",
+  "policy_id": "POL-TEST-032",
+  "declared_at": "2026-11-10T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "type": "collision",
+   "description": "Choc sur le cote droit en sortie de parking."
+  },
+  "estimated_amount_eur": 4270.0,
+  "attachments": [
+   "files/clm-test-032-photo.svg",
+   "files/clm-test-032-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-033",
+  "policy_id": "POL-TEST-033",
+  "declared_at": "2026-11-15T10:00:00Z",
+  "incident": {
+   "date": "2026-11-11",
+   "description": "Le moteur a lache sur l'autoroute, aucun choc."
+  },
+  "estimated_amount_eur": 5450.0,
+  "attachments": [
+   "files/clm-test-033-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-034",
+  "policy_id": "POL-TEST-034",
+  "declared_at": "2026-12-27T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "collision",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 7400.0,
+  "attachments": [
+   "files/clm-test-034-photo.svg",
+   "files/clm-test-034-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-035",
+  "policy_id": "POL-TEST-035",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "type": "collision",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 880.0,
+  "attachments": [
+   "files/clm-test-035-photo.svg",
+   "files/clm-test-035-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-036",
+  "policy_id": "POL-TEST-036",
+  "declared_at": "2026-11-05T10:00:00Z",
+  "incident": {
+   "date": "2026-11-05",
+   "type": "collision",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 760.0,
+  "attachments": [
+   "files/clm-test-036-photo.svg",
+   "files/clm-test-036-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-037",
+  "policy_id": "POL-TEST-037",
+  "declared_at": "2026-11-16T10:00:00Z",
+  "incident": {
+   "date": "2026-11-11",
+   "type": "mechanical_failure",
+   "description": "Engine seized while driving, never hit anything."
+  },
+  "estimated_amount_eur": 3730.0,
+  "attachments": [
+   "files/clm-test-037-photo.svg",
+   "files/clm-test-037-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-038",
+  "policy_id": "POL-TEST-038",
+  "declared_at": "2026-11-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "type": "collision",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 5270.0,
+  "attachments": [
+   "files/clm-test-038-photo.svg",
+   "files/clm-test-038-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-039",
+  "policy_id": "POL-TEST-039",
+  "declared_at": "2026-11-04T10:00:00Z",
+  "incident": {
+   "date": "2026-11-04",
+   "type": "collision",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 3010.0,
+  "attachments": [
+   "files/clm-test-039-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-040",
+  "policy_id": "POL-TEST-040",
+  "declared_at": "2026-12-28T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "type": "collision",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 11100.0,
+  "attachments": [
+   "files/clm-test-040-photo.svg",
+   "files/clm-test-040-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-041",
+  "policy_id": "POL-TEST-041",
+  "declared_at": "2026-11-27T10:00:00Z",
+  "incident": {
+   "date": "2026-11-24",
+   "type": "collision",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 4150.0,
+  "attachments": [
+   "files/clm-test-041-photo.svg",
+   "files/clm-test-041-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-042",
+  "policy_id": "POL-TEST-042",
+  "declared_at": "2026-11-01T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 6580.0,
+  "attachments": [
+   "files/clm-test-042-photo.svg",
+   "files/clm-test-042-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-043",
+  "policy_id": "POL-TEST-043",
+  "declared_at": "2026-11-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "type": "collision",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 5900.0,
+  "attachments": [
+   "files/clm-test-043-photo.svg",
+   "files/clm-test-043-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-044",
+  "policy_id": "POL-TEST-044",
+  "declared_at": "2026-11-15T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "type": "collision",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 1920.0,
+  "attachments": [
+   "files/clm-test-044-photo.svg",
+   "files/clm-test-044-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-045",
+  "policy_id": "POL-TEST-045",
+  "declared_at": "2026-11-03T10:00:00Z",
+  "incident": {
+   "date": "2026-11-03",
+   "type": "collision",
+   "description": "Choc lateral gauche lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 2700.0,
+  "attachments": [
+   "files/clm-test-045-photo.svg",
+   "files/clm-test-045-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-046",
+  "policy_id": "POL-TEST-046",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-13",
+   "type": "collision",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 790.0,
+  "attachments": [
+   "files/clm-test-046-photo.svg",
+   "files/clm-test-046-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-047",
+  "policy_id": "POL-TEST-047",
+  "declared_at": "2026-11-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-15",
+   "description": "Le moteur a lache sur l'autoroute, aucun choc."
+  },
+  "estimated_amount_eur": 3490.0,
+  "attachments": [
+   "files/clm-test-047-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-048",
+  "policy_id": "POL-TEST-048",
+  "declared_at": "2026-11-16T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "type": "collision",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 4700.0,
+  "attachments": [
+   "files/clm-test-048-photo.svg",
+   "files/clm-test-048-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-049",
+  "policy_id": "POL-TEST-049",
+  "declared_at": "2026-11-19T10:00:00Z",
+  "incident": {
+   "date": "2026-11-15",
+   "description": "Impact on the right side leaving a car park."
+  },
+  "estimated_amount_eur": 4610.0,
+  "attachments": [
+   "files/clm-test-049-photo.svg",
+   "files/clm-test-049-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-050",
+  "policy_id": "POL-TEST-050",
+  "declared_at": "2026-11-02T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "type": "collision",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 3570.0,
+  "attachments": [
+   "files/clm-test-050-photo.svg",
+   "files/clm-test-050-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-051",
+  "policy_id": "POL-TEST-051",
+  "declared_at": "2027-01-02T10:00:00Z",
+  "incident": {
+   "date": "2026-11-18",
+   "type": "collision",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 3160.0,
+  "attachments": [
+   "files/clm-test-051-photo.svg",
+   "files/clm-test-051-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-052",
+  "policy_id": "POL-TEST-052",
+  "declared_at": "2026-11-24T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 1070.0,
+  "attachments": [
+   "files/clm-test-052-photo.svg",
+   "files/clm-test-052-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-053",
+  "policy_id": "POL-TEST-053",
+  "declared_at": "2026-11-06T10:00:00Z",
+  "incident": {
+   "date": "2026-11-05",
+   "type": "collision",
+   "description": "Right side hit by a cyclist."
+  },
+  "estimated_amount_eur": 6760.0,
+  "attachments": [
+   "files/clm-test-053-photo.svg",
+   "files/clm-test-053-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-054",
+  "policy_id": "POL-TEST-054",
+  "declared_at": "2026-11-30T10:00:00Z",
+  "incident": {
+   "date": "2026-11-25",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 680.0,
+  "attachments": [
+   "files/clm-test-054-photo.svg",
+   "files/clm-test-054-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-055",
+  "policy_id": "POL-TEST-055",
+  "declared_at": "2026-11-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "collision",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 2650.0,
+  "attachments": [
+   "files/clm-test-055-photo.svg",
+   "files/clm-test-055-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-056",
+  "policy_id": "POL-TEST-056",
+  "declared_at": "2027-01-08T10:00:00Z",
+  "incident": {
+   "date": "2026-11-22",
+   "type": "collision",
+   "description": "Choc avant a faible vitesse contre un muret."
+  },
+  "estimated_amount_eur": 540.0,
+  "attachments": [
+   "files/clm-test-056-photo.svg",
+   "files/clm-test-056-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-057",
+  "policy_id": "POL-TEST-057",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-21",
+   "description": "Bumped into the car ahead in a traffic jam."
+  },
+  "estimated_amount_eur": 1040.0,
+  "attachments": [
+   "files/clm-test-057-photo.svg",
+   "files/clm-test-057-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-058",
+  "policy_id": "POL-TEST-058",
+  "declared_at": "2026-11-25T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "type": "collision",
+   "description": "Impact on the right side leaving a car park."
+  },
+  "estimated_amount_eur": 1250.0,
+  "attachments": [
+   "files/clm-test-058-photo.svg",
+   "files/clm-test-058-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-059",
+  "policy_id": "POL-TEST-059",
+  "declared_at": "2026-11-29T10:00:00Z",
+  "incident": {
+   "date": "2026-11-25",
+   "description": "Panne moteur sans collision."
+  },
+  "estimated_amount_eur": 1070.0,
+  "attachments": [
+   "files/clm-test-059-photo.svg",
+   "files/clm-test-059-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-060",
+  "policy_id": "POL-TEST-060",
+  "declared_at": "2026-11-18T10:00:00Z",
+  "incident": {
+   "date": "2026-11-16",
+   "description": "Embouti l'avant dans un rond-point."
+  },
+  "estimated_amount_eur": 1500.0,
+  "attachments": [
+   "files/clm-test-060-photo.svg",
+   "files/clm-test-060-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-061",
+  "policy_id": "POL-TEST-061",
+  "declared_at": "2026-11-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "collision",
+   "description": "Choc arriere en marche arriere."
+  },
+  "estimated_amount_eur": 4250.0,
+  "attachments": [
+   "files/clm-test-061-photo.svg",
+   "files/clm-test-061-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-062",
+  "policy_id": "POL-TEST-062",
+  "declared_at": "2026-11-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-11",
+   "type": "collision",
+   "description": "Right side hit by a cyclist."
+  },
+  "estimated_amount_eur": 3120.0,
+  "attachments": [
+   "files/clm-test-062-photo.svg",
+   "files/clm-test-062-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-063",
+  "policy_id": "POL-TEST-063",
+  "declared_at": "2026-11-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-09",
+   "description": "Choc avant a faible vitesse contre un muret."
+  },
+  "estimated_amount_eur": 2730.0,
+  "attachments": [
+   "files/clm-test-063-photo.svg",
+   "files/clm-test-063-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-064",
+  "policy_id": "POL-TEST-064",
+  "declared_at": "2026-11-05T10:00:00Z",
+  "incident": {
+   "date": "2026-11-02",
+   "type": "collision",
+   "description": "Rear-ended at a traffic light."
+  },
+  "estimated_amount_eur": 15850.0,
+  "attachments": [
+   "files/clm-test-064-photo.svg",
+   "files/clm-test-064-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-065",
+  "policy_id": "POL-TEST-065",
+  "declared_at": "2026-11-27T10:00:00Z",
+  "incident": {
+   "date": "2026-11-24",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 8730.0,
+  "attachments": [
+   "files/clm-test-065-photo.svg",
+   "files/clm-test-065-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-066",
+  "policy_id": "POL-TEST-066",
+  "declared_at": "2026-11-06T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "type": "collision",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 700.0,
+  "attachments": [
+   "files/clm-test-066-photo.svg",
+   "files/clm-test-066-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-067",
+  "policy_id": "POL-TEST-067",
+  "declared_at": "2026-11-25T10:00:00Z",
+  "incident": {
+   "date": "2026-11-23",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 6540.0,
+  "attachments": [
+   "files/clm-test-067-photo.svg",
+   "files/clm-test-067-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-068",
+  "policy_id": "POL-TEST-068",
+  "declared_at": "2026-11-04T10:00:00Z",
+  "incident": {
+   "date": "2026-11-04",
+   "description": "Le moteur a lache sur l'autoroute, aucun choc."
+  },
+  "estimated_amount_eur": 3600.0,
+  "attachments": [
+   "files/clm-test-068-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-069",
+  "policy_id": "POL-TEST-069",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-13",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 990.0,
+  "attachments": [
+   "files/clm-test-069-photo.svg",
+   "files/clm-test-069-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-070",
+  "policy_id": "POL-TEST-070",
+  "declared_at": "2026-11-23T10:00:00Z",
+  "incident": {
+   "date": "2026-11-21",
+   "type": "collision",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 1050.0,
+  "attachments": [
+   "files/clm-test-070-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-071",
+  "policy_id": "POL-TEST-071",
+  "declared_at": "2026-11-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 670.0,
+  "attachments": [
+   "files/clm-test-071-photo.svg",
+   "files/clm-test-071-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-072",
+  "policy_id": "POL-TEST-072",
+  "declared_at": "2026-11-04T10:00:00Z",
+  "incident": {
+   "date": "2026-11-04",
+   "type": "collision",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 2700.0,
+  "attachments": [
+   "files/clm-test-072-photo.svg",
+   "files/clm-test-072-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-073",
+  "policy_id": "POL-TEST-073",
+  "declared_at": "2026-12-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "type": "collision",
+   "description": "Choc sur le cote droit en sortie de parking."
+  },
+  "estimated_amount_eur": 1350.0,
+  "attachments": [
+   "files/clm-test-073-photo.svg",
+   "files/clm-test-073-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-074",
+  "policy_id": "POL-TEST-074",
+  "declared_at": "2026-11-23T10:00:00Z",
+  "incident": {
+   "date": "2026-11-22",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 740.0,
+  "attachments": [
+   "files/clm-test-074-photo.svg",
+   "files/clm-test-074-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-075",
+  "policy_id": "POL-TEST-075",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-13",
+   "type": "collision",
+   "description": "Vehicule percute a l'arriere a un feu rouge."
+  },
+  "estimated_amount_eur": 6610.0,
+  "attachments": [
+   "files/clm-test-075-photo.svg",
+   "files/clm-test-075-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-076",
+  "policy_id": "POL-TEST-076",
+  "declared_at": "2026-11-16T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "type": "mechanical_failure",
+   "description": "Engine seized while driving, never hit anything."
+  },
+  "estimated_amount_eur": 3190.0,
+  "attachments": [
+   "files/clm-test-076-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-077",
+  "policy_id": "POL-TEST-077",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "type": "collision",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 4670.0,
+  "attachments": [
+   "files/clm-test-077-photo.svg",
+   "files/clm-test-077-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-078",
+  "policy_id": "POL-TEST-078",
+  "declared_at": "2026-11-06T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 3450.0,
+  "attachments": [
+   "files/clm-test-078-photo.svg",
+   "files/clm-test-078-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-079",
+  "policy_id": "POL-TEST-079",
+  "declared_at": "2026-11-15T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "description": "Choc lateral gauche lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 8500.0,
+  "attachments": [
+   "files/clm-test-079-photo.svg",
+   "files/clm-test-079-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-080",
+  "policy_id": "POL-TEST-080",
+  "declared_at": "2026-11-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "collision",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 5610.0,
+  "attachments": [
+   "files/clm-test-080-photo.svg",
+   "files/clm-test-080-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-081",
+  "policy_id": "POL-TEST-081",
+  "declared_at": "2026-11-27T10:00:00Z",
+  "incident": {
+   "date": "2026-11-22",
+   "type": "collision",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 1470.0,
+  "attachments": [
+   "files/clm-test-081-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-082",
+  "policy_id": "POL-TEST-082",
+  "declared_at": "2026-11-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "type": "collision",
+   "description": "Impact on the right side leaving a car park."
+  },
+  "estimated_amount_eur": 3830.0,
+  "attachments": [
+   "files/clm-test-082-photo.svg",
+   "files/clm-test-082-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-083",
+  "policy_id": "POL-TEST-083",
+  "declared_at": "2027-01-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "type": "collision",
+   "description": "Bosse sur le cote passager apres un accrochage."
+  },
+  "estimated_amount_eur": 11500.0,
+  "attachments": [
+   "files/clm-test-083-photo.svg",
+   "files/clm-test-083-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-084",
+  "policy_id": "POL-TEST-084",
+  "declared_at": "2026-11-30T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "type": "collision",
+   "description": "Choc lateral gauche lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 610.0,
+  "attachments": [
+   "files/clm-test-084-photo.svg",
+   "files/clm-test-084-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-085",
+  "policy_id": "POL-TEST-085",
+  "declared_at": "2026-11-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-10",
+   "type": "mechanical_failure",
+   "description": "Engine failure without a collision."
+  },
+  "estimated_amount_eur": 840.0,
+  "attachments": [
+   "files/clm-test-085-photo.svg",
+   "files/clm-test-085-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-086",
+  "policy_id": "POL-TEST-086",
+  "declared_at": "2026-11-10T10:00:00Z",
+  "incident": {
+   "date": "2026-11-10",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 450.0,
+  "attachments": [
+   "files/clm-test-086-photo.svg",
+   "files/clm-test-086-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-087",
+  "policy_id": "POL-TEST-087",
+  "declared_at": "2027-01-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 2170.0,
+  "attachments": [
+   "files/clm-test-087-photo.svg",
+   "files/clm-test-087-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-088",
+  "policy_id": "POL-TEST-088",
+  "declared_at": "2026-11-05T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "type": "collision",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 1100.0,
+  "attachments": [
+   "files/clm-test-088-photo.svg",
+   "files/clm-test-088-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-089",
+  "policy_id": "POL-TEST-089",
+  "declared_at": "2027-01-05T10:00:00Z",
+  "incident": {
+   "date": "2026-11-19",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 3750.0,
+  "attachments": [
+   "files/clm-test-089-photo.svg",
+   "files/clm-test-089-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-090",
+  "policy_id": "POL-TEST-090",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-13",
+   "type": "collision",
+   "description": "Vehicule percute a l'arriere a un feu rouge."
+  },
+  "estimated_amount_eur": 790.0,
+  "attachments": [
+   "files/clm-test-090-photo.svg",
+   "files/clm-test-090-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-091",
+  "policy_id": "POL-TEST-091",
+  "declared_at": "2026-11-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "collision",
+   "description": "Collision frontale legere dans un embouteillage."
+  },
+  "estimated_amount_eur": 8850.0,
+  "attachments": [
+   "files/clm-test-091-photo.svg",
+   "files/clm-test-091-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-092",
+  "policy_id": "POL-TEST-092",
+  "declared_at": "2026-11-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "type": "collision",
+   "description": "Choc arriere en marche arriere."
+  },
+  "estimated_amount_eur": 5620.0,
+  "attachments": [
+   "files/clm-test-092-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-093",
+  "policy_id": "POL-TEST-093",
+  "declared_at": "2026-11-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-22",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 7840.0,
+  "attachments": [
+   "files/clm-test-093-photo.svg",
+   "files/clm-test-093-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-094",
+  "policy_id": "POL-TEST-094",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-09",
+   "type": "collision",
+   "description": "Choc sur le cote droit en sortie de parking."
+  },
+  "estimated_amount_eur": 1860.0,
+  "attachments": [
+   "files/clm-test-094-photo.svg",
+   "files/clm-test-094-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-095",
+  "policy_id": "POL-TEST-095",
+  "declared_at": "2026-11-27T10:00:00Z",
+  "incident": {
+   "date": "2026-11-25",
+   "description": "Rear-ended at a traffic light."
+  },
+  "estimated_amount_eur": 1870.0,
+  "attachments": [
+   "files/clm-test-095-photo.svg",
+   "files/clm-test-095-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-096",
+  "policy_id": "POL-TEST-096",
+  "declared_at": "2026-11-06T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "description": "Casse de la boite de vitesse sur autoroute."
+  },
+  "estimated_amount_eur": 2950.0,
+  "attachments": [
+   "files/clm-test-096-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-097",
+  "policy_id": "POL-TEST-097",
+  "declared_at": "2026-11-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-16",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 2090.0,
+  "attachments": [
+   "files/clm-test-097-photo.svg",
+   "files/clm-test-097-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-098",
+  "policy_id": "POL-TEST-098",
+  "declared_at": "2026-12-31T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 710.0,
+  "attachments": [
+   "files/clm-test-098-photo.svg",
+   "files/clm-test-098-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-099",
+  "policy_id": "POL-TEST-099",
+  "declared_at": "2026-11-24T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "description": "Collision frontale legere dans un embouteillage."
+  },
+  "estimated_amount_eur": 2200.0,
+  "attachments": [
+   "files/clm-test-099-photo.svg",
+   "files/clm-test-099-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-100",
+  "policy_id": "POL-TEST-100",
+  "declared_at": "2026-11-18T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "description": "Accrochage sur le flanc gauche dans un parking."
+  },
+  "estimated_amount_eur": 1170.0,
+  "attachments": [
+   "files/clm-test-100-photo.svg",
+   "files/clm-test-100-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-101",
+  "policy_id": "POL-TEST-101",
+  "declared_at": "2026-12-09T10:00:00Z",
+  "incident": {
+   "date": "2026-11-05",
+   "type": "collision",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 1080.0,
+  "attachments": [
+   "files/clm-test-101-photo.svg",
+   "files/clm-test-101-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-102",
+  "policy_id": "POL-TEST-102",
+  "declared_at": "2026-11-19T10:00:00Z",
+  "incident": {
+   "date": "2026-11-15",
+   "type": "collision",
+   "description": "Right side hit by a cyclist."
+  },
+  "estimated_amount_eur": 1010.0,
+  "attachments": [
+   "files/clm-test-102-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-103",
+  "policy_id": "POL-TEST-103",
+  "declared_at": "2026-11-10T10:00:00Z",
+  "incident": {
+   "date": "2026-11-05",
+   "description": "Bosse sur le cote passager apres un accrochage."
+  },
+  "estimated_amount_eur": 2400.0,
+  "attachments": [
+   "files/clm-test-103-photo.svg",
+   "files/clm-test-103-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-104",
+  "policy_id": "POL-TEST-104",
+  "declared_at": "2026-12-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-02",
+   "type": "collision",
+   "description": "Right side hit by a cyclist."
+  },
+  "estimated_amount_eur": 3810.0,
+  "attachments": [
+   "files/clm-test-104-photo.svg",
+   "files/clm-test-104-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-105",
+  "policy_id": "POL-TEST-105",
+  "declared_at": "2026-11-07T10:00:00Z",
+  "incident": {
+   "date": "2026-11-04",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 520.0,
+  "attachments": [
+   "files/clm-test-105-photo.svg",
+   "files/clm-test-105-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-106",
+  "policy_id": "POL-TEST-106",
+  "declared_at": "2026-11-15T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "type": "mechanical_failure",
+   "description": "Engine seized while driving, never hit anything."
+  },
+  "estimated_amount_eur": 8480.0,
+  "attachments": [
+   "files/clm-test-106-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-107",
+  "policy_id": "POL-TEST-107",
+  "declared_at": "2026-11-08T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 590.0,
+  "attachments": [
+   "files/clm-test-107-photo.svg",
+   "files/clm-test-107-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-108",
+  "policy_id": "POL-TEST-108",
+  "declared_at": "2026-11-25T10:00:00Z",
+  "incident": {
+   "date": "2026-11-25",
+   "type": "collision",
+   "description": "Minor frontal collision in traffic."
+  },
+  "estimated_amount_eur": 3190.0,
+  "attachments": [
+   "files/clm-test-108-photo.svg",
+   "files/clm-test-108-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-109",
+  "policy_id": "POL-TEST-109",
+  "declared_at": "2026-11-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "type": "collision",
+   "description": "Impact on the right side leaving a car park."
+  },
+  "estimated_amount_eur": 2270.0,
+  "attachments": [
+   "files/clm-test-109-photo.svg",
+   "files/clm-test-109-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-110",
+  "policy_id": "POL-TEST-110",
+  "declared_at": "2026-11-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "description": "Accrochage lateral droit avec un poteau."
+  },
+  "estimated_amount_eur": 790.0,
+  "attachments": [
+   "files/clm-test-110-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-111",
+  "policy_id": "POL-TEST-111",
+  "declared_at": "2026-11-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "collision",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 1140.0,
+  "attachments": [
+   "files/clm-test-111-photo.svg",
+   "files/clm-test-111-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-112",
+  "policy_id": "POL-TEST-112",
+  "declared_at": "2026-11-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-10",
+   "description": "Choc arriere en marche arriere."
+  },
+  "estimated_amount_eur": 980.0,
+  "attachments": [
+   "files/clm-test-112-photo.svg",
+   "files/clm-test-112-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-113",
+  "policy_id": "POL-TEST-113",
+  "declared_at": "2026-11-28T10:00:00Z",
+  "incident": {
+   "date": "2026-11-25",
+   "description": "Accrochage lateral droit avec un poteau."
+  },
+  "estimated_amount_eur": 1000.0,
+  "attachments": [
+   "files/clm-test-113-photo.svg",
+   "files/clm-test-113-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-114",
+  "policy_id": "POL-TEST-114",
+  "declared_at": "2026-12-06T10:00:00Z",
+  "incident": {
+   "date": "2026-11-02",
+   "type": "collision",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 930.0,
+  "attachments": [
+   "files/clm-test-114-photo.svg",
+   "files/clm-test-114-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-115",
+  "policy_id": "POL-TEST-115",
+  "declared_at": "2026-11-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "type": "collision",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 2650.0,
+  "attachments": [
+   "files/clm-test-115-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-116",
+  "policy_id": "POL-TEST-116",
+  "declared_at": "2026-11-25T10:00:00Z",
+  "incident": {
+   "date": "2026-11-21",
+   "type": "collision",
+   "description": "Accrochage sur le flanc gauche dans un parking."
+  },
+  "estimated_amount_eur": 5230.0,
+  "attachments": [
+   "files/clm-test-116-photo.svg",
+   "files/clm-test-116-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-117",
+  "policy_id": "POL-TEST-117",
+  "declared_at": "2026-11-25T10:00:00Z",
+  "incident": {
+   "date": "2026-11-25",
+   "description": "Right side hit by a cyclist."
+  },
+  "estimated_amount_eur": 1460.0,
+  "attachments": [
+   "files/clm-test-117-photo.svg",
+   "files/clm-test-117-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-118",
+  "policy_id": "POL-TEST-118",
+  "declared_at": "2026-11-18T10:00:00Z",
+  "incident": {
+   "date": "2026-11-18",
+   "type": "collision",
+   "description": "Vehicule percute a l'arriere a un feu rouge."
+  },
+  "estimated_amount_eur": 1100.0,
+  "attachments": [
+   "files/clm-test-118-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-119",
+  "policy_id": "POL-TEST-119",
+  "declared_at": "2026-12-15T10:00:00Z",
+  "incident": {
+   "date": "2026-11-02",
+   "description": "Rear-ended at a traffic light."
+  },
+  "estimated_amount_eur": 1210.0,
+  "attachments": [
+   "files/clm-test-119-photo.svg",
+   "files/clm-test-119-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-120",
+  "policy_id": "POL-TEST-120",
+  "declared_at": "2026-11-10T10:00:00Z",
+  "incident": {
+   "date": "2026-11-09",
+   "type": "collision",
+   "description": "Choc avant a faible vitesse contre un muret."
+  },
+  "estimated_amount_eur": 630.0,
+  "attachments": [
+   "files/clm-test-120-photo.svg",
+   "files/clm-test-120-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-121",
+  "policy_id": "POL-TEST-121",
+  "declared_at": "2026-11-19T10:00:00Z",
+  "incident": {
+   "date": "2026-11-15",
+   "type": "collision",
+   "description": "Choc lateral gauche lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 560.0,
+  "attachments": [
+   "files/clm-test-121-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-122",
+  "policy_id": "POL-TEST-122",
+  "declared_at": "2026-11-07T10:00:00Z",
+  "incident": {
+   "date": "2026-11-07",
+   "type": "collision",
+   "description": "Right side hit by a cyclist."
+  },
+  "estimated_amount_eur": 2900.0,
+  "attachments": [
+   "files/clm-test-122-photo.svg",
+   "files/clm-test-122-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-123",
+  "policy_id": "POL-TEST-123",
+  "declared_at": "2026-11-04T10:00:00Z",
+  "incident": {
+   "date": "2026-11-04",
+   "description": "Choc arriere en marche arriere."
+  },
+  "estimated_amount_eur": 7920.0,
+  "attachments": [
+   "files/clm-test-123-photo.svg",
+   "files/clm-test-123-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-124",
+  "policy_id": "POL-TEST-124",
+  "declared_at": "2026-11-04T10:00:00Z",
+  "incident": {
+   "date": "2026-11-04",
+   "type": "collision",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 3040.0,
+  "attachments": [
+   "files/clm-test-124-photo.svg",
+   "files/clm-test-124-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-125",
+  "policy_id": "POL-TEST-125",
+  "declared_at": "2026-11-15T10:00:00Z",
+  "incident": {
+   "date": "2026-11-14",
+   "type": "collision",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 2120.0,
+  "attachments": [
+   "files/clm-test-125-photo.svg",
+   "files/clm-test-125-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-126",
+  "policy_id": "POL-TEST-126",
+  "declared_at": "2026-11-14T10:00:00Z",
+  "incident": {
+   "date": "2026-11-11",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 3640.0,
+  "attachments": [
+   "files/clm-test-126-photo.svg",
+   "files/clm-test-126-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-127",
+  "policy_id": "POL-TEST-127",
+  "declared_at": "2026-12-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "description": "Vehicule percute a l'arriere a un feu rouge."
+  },
+  "estimated_amount_eur": 710.0,
+  "attachments": [
+   "files/clm-test-127-photo.svg",
+   "files/clm-test-127-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-128",
+  "policy_id": "POL-TEST-128",
+  "declared_at": "2026-11-24T10:00:00Z",
+  "incident": {
+   "date": "2026-11-24",
+   "description": "Embouti l'avant dans un rond-point."
+  },
+  "estimated_amount_eur": 2660.0,
+  "attachments": [
+   "files/clm-test-128-photo.svg",
+   "files/clm-test-128-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-129",
+  "policy_id": "POL-TEST-129",
+  "declared_at": "2026-11-07T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 4000.0,
+  "attachments": [
+   "files/clm-test-129-photo.svg",
+   "files/clm-test-129-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-130",
+  "policy_id": "POL-TEST-130",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "type": "collision",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 3340.0,
+  "attachments": [
+   "files/clm-test-130-photo.svg",
+   "files/clm-test-130-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-131",
+  "policy_id": "POL-TEST-131",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "type": "collision",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 2810.0,
+  "attachments": [
+   "files/clm-test-131-photo.svg",
+   "files/clm-test-131-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-132",
+  "policy_id": "POL-TEST-132",
+  "declared_at": "2026-11-04T10:00:00Z",
+  "incident": {
+   "date": "2026-11-03",
+   "type": "collision",
+   "description": "Embouti l'avant dans un rond-point."
+  },
+  "estimated_amount_eur": 6010.0,
+  "attachments": [
+   "files/clm-test-132-photo.svg",
+   "files/clm-test-132-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-133",
+  "policy_id": "POL-TEST-133",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "description": "Rear-ended at a traffic light."
+  },
+  "estimated_amount_eur": 3160.0,
+  "attachments": [
+   "files/clm-test-133-photo.svg",
+   "files/clm-test-133-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-134",
+  "policy_id": "POL-TEST-134",
+  "declared_at": "2026-11-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 5890.0,
+  "attachments": [
+   "files/clm-test-134-photo.svg",
+   "files/clm-test-134-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-135",
+  "policy_id": "POL-TEST-135",
+  "declared_at": "2026-11-10T10:00:00Z",
+  "incident": {
+   "date": "2026-11-07",
+   "type": "collision",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 3900.0,
+  "attachments": [
+   "files/clm-test-135-photo.svg",
+   "files/clm-test-135-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-136",
+  "policy_id": "POL-TEST-136",
+  "declared_at": "2026-11-07T10:00:00Z",
+  "incident": {
+   "date": "2026-11-03",
+   "type": "collision",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 1280.0,
+  "attachments": [
+   "files/clm-test-136-photo.svg",
+   "files/clm-test-136-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-137",
+  "policy_id": "POL-TEST-137",
+  "declared_at": "2026-11-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-19",
+   "type": "collision",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 1980.0,
+  "attachments": [
+   "files/clm-test-137-photo.svg",
+   "files/clm-test-137-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-138",
+  "policy_id": "POL-TEST-138",
+  "declared_at": "2026-11-24T10:00:00Z",
+  "incident": {
+   "date": "2026-11-22",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 8830.0,
+  "attachments": [
+   "files/clm-test-138-photo.svg",
+   "files/clm-test-138-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-139",
+  "policy_id": "POL-TEST-139",
+  "declared_at": "2026-11-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-07",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 2350.0,
+  "attachments": [
+   "files/clm-test-139-photo.svg",
+   "files/clm-test-139-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-140",
+  "policy_id": "POL-TEST-140",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-23",
+   "type": "collision",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 2080.0,
+  "attachments": [
+   "files/clm-test-140-photo.svg",
+   "files/clm-test-140-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-141",
+  "policy_id": "POL-TEST-141",
+  "declared_at": "2026-11-16T10:00:00Z",
+  "incident": {
+   "date": "2026-11-16",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 2230.0,
+  "attachments": [
+   "files/clm-test-141-photo.svg",
+   "files/clm-test-141-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-142",
+  "policy_id": "POL-TEST-142",
+  "declared_at": "2026-11-18T10:00:00Z",
+  "incident": {
+   "date": "2026-11-15",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 7730.0,
+  "attachments": [
+   "files/clm-test-142-photo.svg",
+   "files/clm-test-142-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-143",
+  "policy_id": "POL-TEST-143",
+  "declared_at": "2026-11-06T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "type": "mechanical_failure",
+   "description": "Engine failure without a collision."
+  },
+  "estimated_amount_eur": 770.0,
+  "attachments": [
+   "files/clm-test-143-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-144",
+  "policy_id": "POL-TEST-144",
+  "declared_at": "2026-11-08T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "type": "collision",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 410.0,
+  "attachments": [
+   "files/clm-test-144-photo.svg",
+   "files/clm-test-144-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-145",
+  "policy_id": "POL-TEST-145",
+  "declared_at": "2026-11-08T10:00:00Z",
+  "incident": {
+   "date": "2026-11-03",
+   "type": "collision",
+   "description": "Bumped into the car ahead in a traffic jam."
+  },
+  "estimated_amount_eur": 3070.0,
+  "attachments": [
+   "files/clm-test-145-photo.svg",
+   "files/clm-test-145-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-146",
+  "policy_id": "POL-TEST-146",
+  "declared_at": "2026-11-24T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "type": "collision",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 4150.0,
+  "attachments": [
+   "files/clm-test-146-photo.svg",
+   "files/clm-test-146-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-147",
+  "policy_id": "POL-TEST-147",
+  "declared_at": "2026-11-29T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "type": "collision",
+   "description": "Bosse sur le cote passager apres un accrochage."
+  },
+  "estimated_amount_eur": 2020.0,
+  "attachments": [
+   "files/clm-test-147-photo.svg",
+   "files/clm-test-147-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-148",
+  "policy_id": "POL-TEST-148",
+  "declared_at": "2026-11-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 2450.0,
+  "attachments": [
+   "files/clm-test-148-photo.svg",
+   "files/clm-test-148-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-149",
+  "policy_id": "POL-TEST-149",
+  "declared_at": "2026-11-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-20",
+   "type": "collision",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 690.0,
+  "attachments": [
+   "files/clm-test-149-photo.svg",
+   "files/clm-test-149-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-150",
+  "policy_id": "POL-TEST-150",
+  "declared_at": "2026-11-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 3910.0,
+  "attachments": [
+   "files/clm-test-150-photo.svg",
+   "files/clm-test-150-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-151",
+  "policy_id": "POL-TEST-151",
+  "declared_at": "2026-11-06T10:00:00Z",
+  "incident": {
+   "date": "2026-11-05",
+   "description": "Choc sur le cote droit en sortie de parking."
+  },
+  "estimated_amount_eur": 11300.0,
+  "attachments": [
+   "files/clm-test-151-photo.svg",
+   "files/clm-test-151-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-152",
+  "policy_id": "POL-TEST-152",
+  "declared_at": "2026-12-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-05",
+   "type": "collision",
+   "description": "Accrochage lateral droit avec un poteau."
+  },
+  "estimated_amount_eur": 9430.0,
+  "attachments": [
+   "files/clm-test-152-photo.svg",
+   "files/clm-test-152-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-153",
+  "policy_id": "POL-TEST-153",
+  "declared_at": "2026-11-07T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "description": "Passenger side struck by a scooter in town."
+  },
+  "estimated_amount_eur": 3350.0,
+  "attachments": [
+   "files/clm-test-153-photo.svg",
+   "files/clm-test-153-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-154",
+  "policy_id": "POL-TEST-154",
+  "declared_at": "2026-11-16T10:00:00Z",
+  "incident": {
+   "date": "2026-11-14",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 1230.0,
+  "attachments": [
+   "files/clm-test-154-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-155",
+  "policy_id": "POL-TEST-155",
+  "declared_at": "2026-11-09T10:00:00Z",
+  "incident": {
+   "date": "2026-11-04",
+   "type": "collision",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 12000.0,
+  "attachments": [
+   "files/clm-test-155-photo.svg",
+   "files/clm-test-155-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-156",
+  "policy_id": "POL-TEST-156",
+  "declared_at": "2026-11-07T10:00:00Z",
+  "incident": {
+   "date": "2026-11-06",
+   "type": "collision",
+   "description": "Hit from behind while stopped."
+  },
+  "estimated_amount_eur": 8310.0,
+  "attachments": [
+   "files/clm-test-156-photo.svg",
+   "files/clm-test-156-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-157",
+  "policy_id": "POL-TEST-157",
+  "declared_at": "2026-11-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "description": "Collision frontale legere dans un embouteillage."
+  },
+  "estimated_amount_eur": 7030.0,
+  "attachments": [
+   "files/clm-test-157-photo.svg",
+   "files/clm-test-157-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-158",
+  "policy_id": "POL-TEST-158",
+  "declared_at": "2026-11-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-22",
+   "type": "collision",
+   "description": "Impact on the right side leaving a car park."
+  },
+  "estimated_amount_eur": 1370.0,
+  "attachments": [
+   "files/clm-test-158-photo.svg",
+   "files/clm-test-158-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-159",
+  "policy_id": "POL-TEST-159",
+  "declared_at": "2026-11-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "mechanical_failure",
+   "description": "Le moteur a lache sur l'autoroute, aucun choc."
+  },
+  "estimated_amount_eur": 1640.0,
+  "attachments": [
+   "files/clm-test-159-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-160",
+  "policy_id": "POL-TEST-160",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-25",
+   "type": "collision",
+   "description": "Driver-side panels dented by a reversing van."
+  },
+  "estimated_amount_eur": 6690.0,
+  "attachments": [
+   "files/clm-test-160-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-161",
+  "policy_id": "POL-TEST-161",
+  "declared_at": "2026-11-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "type": "collision",
+   "description": "Vehicule percute a l'arriere a un feu rouge."
+  },
+  "estimated_amount_eur": 5930.0,
+  "attachments": [
+   "files/clm-test-161-photo.svg",
+   "files/clm-test-161-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-162",
+  "policy_id": "POL-TEST-162",
+  "declared_at": "2026-11-08T10:00:00Z",
+  "incident": {
+   "date": "2026-11-07",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 490.0,
+  "attachments": [
+   "files/clm-test-162-photo.svg",
+   "files/clm-test-162-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-163",
+  "policy_id": "POL-TEST-163",
+  "declared_at": "2026-12-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-07",
+   "type": "collision",
+   "description": "Bumped into the car ahead in a traffic jam."
+  },
+  "estimated_amount_eur": 2260.0,
+  "attachments": [
+   "files/clm-test-163-photo.svg",
+   "files/clm-test-163-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-164",
+  "policy_id": "POL-TEST-164",
+  "declared_at": "2026-11-24T10:00:00Z",
+  "incident": {
+   "date": "2026-11-22",
+   "type": "collision",
+   "description": "Impact on the right side leaving a car park."
+  },
+  "estimated_amount_eur": 7290.0,
+  "attachments": [
+   "files/clm-test-164-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-165",
+  "policy_id": "POL-TEST-165",
+  "declared_at": "2026-11-29T10:00:00Z",
+  "incident": {
+   "date": "2026-11-24",
+   "type": "collision",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 2850.0,
+  "attachments": [
+   "files/clm-test-165-photo.svg",
+   "files/clm-test-165-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-166",
+  "policy_id": "POL-TEST-166",
+  "declared_at": "2026-11-08T10:00:00Z",
+  "incident": {
+   "date": "2026-11-03",
+   "type": "collision",
+   "description": "Vehicule percute a l'arriere a un feu rouge."
+  },
+  "estimated_amount_eur": 1390.0,
+  "attachments": [
+   "files/clm-test-166-photo.svg",
+   "files/clm-test-166-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-167",
+  "policy_id": "POL-TEST-167",
+  "declared_at": "2026-11-03T10:00:00Z",
+  "incident": {
+   "date": "2026-11-03",
+   "type": "collision",
+   "description": "Choc avant a faible vitesse contre un muret."
+  },
+  "estimated_amount_eur": 890.0,
+  "attachments": [
+   "files/clm-test-167-photo.svg",
+   "files/clm-test-167-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-168",
+  "policy_id": "POL-TEST-168",
+  "declared_at": "2026-11-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-21",
+   "type": "collision",
+   "description": "Choc avant a faible vitesse contre un muret."
+  },
+  "estimated_amount_eur": 3540.0,
+  "attachments": [
+   "files/clm-test-168-photo.svg",
+   "files/clm-test-168-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-169",
+  "policy_id": "POL-TEST-169",
+  "declared_at": "2026-11-16T10:00:00Z",
+  "incident": {
+   "date": "2026-11-13",
+   "type": "mechanical_failure",
+   "description": "Engine failure without a collision."
+  },
+  "estimated_amount_eur": 860.0,
+  "attachments": [
+   "files/clm-test-169-photo.svg",
+   "files/clm-test-169-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-170",
+  "policy_id": "POL-TEST-170",
+  "declared_at": "2026-12-26T10:00:00Z",
+  "incident": {
+   "date": "2026-11-10",
+   "type": "collision",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 3690.0,
+  "attachments": [
+   "files/clm-test-170-photo.svg",
+   "files/clm-test-170-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-171",
+  "policy_id": "POL-TEST-171",
+  "declared_at": "2026-11-20T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "mechanical_failure",
+   "description": "Panne moteur sans collision."
+  },
+  "estimated_amount_eur": 1130.0,
+  "attachments": [
+   "files/clm-test-171-photo.svg",
+   "files/clm-test-171-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-172",
+  "policy_id": "POL-TEST-172",
+  "declared_at": "2026-11-15T10:00:00Z",
+  "incident": {
+   "date": "2026-11-15",
+   "type": "collision",
+   "description": "Accrochage sur le flanc gauche dans un parking."
+  },
+  "estimated_amount_eur": 780.0,
+  "attachments": [
+   "files/clm-test-172-photo.svg",
+   "files/clm-test-172-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-173",
+  "policy_id": "POL-TEST-173",
+  "declared_at": "2026-11-25T10:00:00Z",
+  "incident": {
+   "date": "2026-11-25",
+   "type": "collision",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 1830.0,
+  "attachments": [
+   "files/clm-test-173-photo.svg",
+   "files/clm-test-173-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-174",
+  "policy_id": "POL-TEST-174",
+  "declared_at": "2026-11-23T10:00:00Z",
+  "incident": {
+   "date": "2026-11-21",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 550.0,
+  "attachments": [
+   "files/clm-test-174-photo.svg",
+   "files/clm-test-174-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-175",
+  "policy_id": "POL-TEST-175",
+  "declared_at": "2026-11-06T10:00:00Z",
+  "incident": {
+   "date": "2026-11-05",
+   "type": "collision",
+   "description": "Accrochage sur le flanc gauche dans un parking."
+  },
+  "estimated_amount_eur": 600.0,
+  "attachments": [
+   "files/clm-test-175-photo.svg",
+   "files/clm-test-175-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-176",
+  "policy_id": "POL-TEST-176",
+  "declared_at": "2026-11-22T10:00:00Z",
+  "incident": {
+   "date": "2026-11-19",
+   "description": "Right side hit by a cyclist."
+  },
+  "estimated_amount_eur": 2130.0,
+  "attachments": [
+   "files/clm-test-176-photo.svg",
+   "files/clm-test-176-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-177",
+  "policy_id": "POL-TEST-177",
+  "declared_at": "2026-11-17T10:00:00Z",
+  "incident": {
+   "date": "2026-11-14",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 2610.0,
+  "attachments": [
+   "files/clm-test-177-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-178",
+  "policy_id": "POL-TEST-178",
+  "declared_at": "2026-11-21T10:00:00Z",
+  "incident": {
+   "date": "2026-11-18",
+   "type": "collision",
+   "description": "Choc avant a faible vitesse contre un muret."
+  },
+  "estimated_amount_eur": 5940.0,
+  "attachments": [
+   "files/clm-test-178-photo.svg",
+   "files/clm-test-178-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-179",
+  "policy_id": "POL-TEST-179",
+  "declared_at": "2026-11-23T10:00:00Z",
+  "incident": {
+   "date": "2026-11-18",
+   "description": "Choc arriere en marche arriere."
+  },
+  "estimated_amount_eur": 6530.0,
+  "attachments": [
+   "files/clm-test-179-photo.svg",
+   "files/clm-test-179-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-180",
+  "policy_id": "POL-TEST-180",
+  "declared_at": "2026-11-14T10:00:00Z",
+  "incident": {
+   "date": "2026-11-10",
+   "type": "collision",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 1260.0,
+  "attachments": [
+   "files/clm-test-180-photo.svg",
+   "files/clm-test-180-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-181",
+  "policy_id": "POL-TEST-181",
+  "declared_at": "2026-11-10T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "type": "collision",
+   "description": "Choc lateral gauche lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 8650.0,
+  "attachments": [
+   "files/clm-test-181-photo.svg",
+   "files/clm-test-181-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-182",
+  "policy_id": "POL-TEST-182",
+  "declared_at": "2026-11-06T10:00:00Z",
+  "incident": {
+   "date": "2026-11-02",
+   "description": "Side impact on the left while parking."
+  },
+  "estimated_amount_eur": 7360.0,
+  "attachments": [
+   "files/clm-test-182-photo.svg",
+   "files/clm-test-182-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-183",
+  "policy_id": "POL-TEST-183",
+  "declared_at": "2026-11-14T10:00:00Z",
+  "incident": {
+   "date": "2026-11-14",
+   "type": "collision",
+   "description": "Impact on the right side leaving a car park."
+  },
+  "estimated_amount_eur": 5610.0,
+  "attachments": [
+   "files/clm-test-183-photo.svg",
+   "files/clm-test-183-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-184",
+  "policy_id": "POL-TEST-184",
+  "declared_at": "2026-11-03T10:00:00Z",
+  "incident": {
+   "date": "2026-11-02",
+   "description": "Bosse sur le cote passager apres un accrochage."
+  },
+  "estimated_amount_eur": 2860.0,
+  "attachments": [
+   "files/clm-test-184-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-185",
+  "policy_id": "POL-TEST-185",
+  "declared_at": "2026-11-03T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "type": "mechanical_failure",
+   "description": "Engine failure without a collision."
+  },
+  "estimated_amount_eur": 1820.0,
+  "attachments": [
+   "files/clm-test-185-photo.svg",
+   "files/clm-test-185-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-186",
+  "policy_id": "POL-TEST-186",
+  "declared_at": "2026-11-09T10:00:00Z",
+  "incident": {
+   "date": "2026-11-04",
+   "description": "Collision frontale legere dans un embouteillage."
+  },
+  "estimated_amount_eur": 1150.0,
+  "attachments": [
+   "files/clm-test-186-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-187",
+  "policy_id": "POL-TEST-187",
+  "declared_at": "2026-11-15T10:00:00Z",
+  "incident": {
+   "date": "2026-11-15",
+   "description": "Minor frontal collision in traffic."
+  },
+  "estimated_amount_eur": 1510.0,
+  "attachments": [
+   "files/clm-test-187-photo.svg",
+   "files/clm-test-187-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-188",
+  "policy_id": "POL-TEST-188",
+  "declared_at": "2026-11-16T10:00:00Z",
+  "incident": {
+   "date": "2026-11-12",
+   "type": "collision",
+   "description": "Le vehicule a ete raye sur tout le flanc gauche par un camion."
+  },
+  "estimated_amount_eur": 1050.0,
+  "attachments": [
+   "files/clm-test-188-photo.svg",
+   "files/clm-test-188-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-189",
+  "policy_id": "POL-TEST-189",
+  "declared_at": "2026-11-01T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "type": "collision",
+   "description": "Choc arriere en marche arriere."
+  },
+  "estimated_amount_eur": 1890.0,
+  "attachments": [
+   "files/clm-test-189-photo.svg",
+   "files/clm-test-189-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-190",
+  "policy_id": "POL-TEST-190",
+  "declared_at": "2026-11-14T10:00:00Z",
+  "incident": {
+   "date": "2026-11-11",
+   "type": "mechanical_failure",
+   "description": "Engine failure without a collision."
+  },
+  "estimated_amount_eur": 5160.0,
+  "attachments": [
+   "files/clm-test-190-photo.svg",
+   "files/clm-test-190-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-191",
+  "policy_id": "POL-TEST-191",
+  "declared_at": "2026-11-27T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "description": "Choc arriere en marche arriere."
+  },
+  "estimated_amount_eur": 1240.0,
+  "attachments": [
+   "files/clm-test-191-photo.svg",
+   "files/clm-test-191-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-192",
+  "policy_id": "POL-TEST-192",
+  "declared_at": "2026-11-28T10:00:00Z",
+  "incident": {
+   "date": "2026-11-26",
+   "type": "collision",
+   "description": "Choc lateral gauche lors d'une manoeuvre de stationnement."
+  },
+  "estimated_amount_eur": 3370.0,
+  "attachments": [
+   "files/clm-test-192-photo.svg",
+   "files/clm-test-192-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-193",
+  "policy_id": "POL-TEST-193",
+  "declared_at": "2026-11-12T10:00:00Z",
+  "incident": {
+   "date": "2026-11-08",
+   "type": "collision",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 1950.0,
+  "attachments": [
+   "files/clm-test-193-photo.svg",
+   "files/clm-test-193-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-194",
+  "policy_id": "POL-TEST-194",
+  "declared_at": "2026-11-13T10:00:00Z",
+  "incident": {
+   "date": "2026-11-09",
+   "type": "collision",
+   "description": "Un vehicule nous a embouti par l'arriere."
+  },
+  "estimated_amount_eur": 850.0,
+  "attachments": [
+   "files/clm-test-194-photo.svg",
+   "files/clm-test-194-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-195",
+  "policy_id": "POL-TEST-195",
+  "declared_at": "2026-11-21T10:00:00Z",
+  "incident": {
+   "date": "2026-11-17",
+   "type": "collision",
+   "description": "Tailgate damaged when another car backed into us."
+  },
+  "estimated_amount_eur": 4980.0,
+  "attachments": [
+   "files/clm-test-195-photo.svg",
+   "files/clm-test-195-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-196",
+  "policy_id": "POL-TEST-196",
+  "declared_at": "2026-11-18T10:00:00Z",
+  "incident": {
+   "date": "2026-11-13",
+   "type": "collision",
+   "description": "Accrochage sur le flanc gauche dans un parking."
+  },
+  "estimated_amount_eur": 1160.0,
+  "attachments": [
+   "files/clm-test-196-photo.svg",
+   "files/clm-test-196-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-197",
+  "policy_id": "POL-TEST-197",
+  "declared_at": "2026-11-11T10:00:00Z",
+  "incident": {
+   "date": "2026-11-07",
+   "type": "mechanical_failure",
+   "description": "Le moteur a lache sur l'autoroute, aucun choc."
+  },
+  "estimated_amount_eur": 2150.0,
+  "attachments": [
+   "files/clm-test-197-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-198",
+  "policy_id": "POL-TEST-198",
+  "declared_at": "2026-11-23T10:00:00Z",
+  "incident": {
+   "date": "2026-11-21",
+   "type": "collision",
+   "description": "Left side scraped against a pillar."
+  },
+  "estimated_amount_eur": 4150.0,
+  "attachments": [
+   "files/clm-test-198-photo.svg"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-199",
+  "policy_id": "POL-TEST-199",
+  "declared_at": "2026-11-03T10:00:00Z",
+  "incident": {
+   "date": "2026-11-01",
+   "type": "collision",
+   "description": "Impact on the right side leaving a car park."
+  },
+  "estimated_amount_eur": 1950.0,
+  "attachments": [
+   "files/clm-test-199-photo.svg",
+   "files/clm-test-199-estimate.pdf"
+  ],
+  "reported_by": "policyholder"
+ },
+ {
+  "claim_id": "CLM-TEST-200",
+  "policy_id": "POL-TEST-200",
+  "declared_at": "2026-11-16T10:00:00Z",
+  "incident": {
+   "date": "2026-11-16",
+   "type": "collision",
+   "description": "Accrochage lateral droit avec un poteau."
+  },
+  "estimated_amount_eur": 3980.0,
+  "attachments": [
+   "files/clm-test-200-photo.svg",
+   "files/clm-test-200-estimate.txt"
+  ],
+  "reported_by": "policyholder"
+ }
+]

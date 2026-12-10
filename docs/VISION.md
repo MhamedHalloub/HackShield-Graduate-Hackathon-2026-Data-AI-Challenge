@@ -79,9 +79,18 @@ python -m eval.run_eval --split test-photos
 | Real VehiDE photos, 640 px (first run) | 71.5% | 97.3% | 63.0% |
 | Real VehiDE photos, 960 px + augmentation | 77.5% | 97.7% | 57.0% |
 
+These three rows use the **flag** zone policy (the behaviour before the leakage fix). Under the default **strict**
+policy, a claim is paid automatically only if a photo confirms where the damage is. The detector never gives the
+side of the car, so on real photos automatic payments become rare:
+
+| Photos, strict zone policy | Decision + route | Automatic precision | Automated | Wrong automatic payouts |
+|---|---|---|---|---|
+| Synthetic drawings | 80.0% | 100% | 42.5% | 0 (2 under flag) |
+| Real VehiDE photos, 960 px + augmentation | 48.0% | 100% | 12.5% | 0 (2 under flag) |
+
 The accuracy loss comes mostly from clean claims sent to human review when the detector is unsure. Automatic decisions stay precise.
 
 ## Limits
 
-- The detector does not give the side of the car, so zone contradictions between a photo and the repair quote are only caught with annotated drawings or the optional vision LLM.
+- The detector does not give the side of the car, so zone contradictions between a photo and the repair quote are only caught with annotated drawings or the optional vision LLM. Under the strict zone policy such claims go to a handler instead of being paid; side-of-car (viewpoint) estimation is the next step.
 - VehiDE has no photos without damage, so false positives on undamaged cars are not measured.

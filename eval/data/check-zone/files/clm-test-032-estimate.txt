@@ -1,0 +1,6 @@
+SYNTHETIC DOCUMENT - REPAIR ESTIMATE
+Reference: DEV-0032
+Vehicule: modele fictif VC-01
+Zone: aile avant droite
+Total amount: 4270 EUR
+Estimate date: 2026-11-10

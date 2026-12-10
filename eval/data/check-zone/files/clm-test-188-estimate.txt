@@ -1,0 +1,6 @@
+DOCUMENT SYNTHETIQUE - DEVIS DE REPARATION
+Reference: DEV-0188
+Vehicule: modele fictif VC-01
+Zone: front left fender
+Montant total TTC: 1 050,00 EUR
+Date du devis: 17/11/2026
