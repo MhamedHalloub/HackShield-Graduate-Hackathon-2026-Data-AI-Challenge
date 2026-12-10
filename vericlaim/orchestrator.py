@@ -105,8 +105,11 @@ def guard(rec: DecisionRecord, store: EvidenceStore, index: ClauseIndex,
     errors = check_decision(rec, store, index, retrieval or [])
     blocking = [e for e in errors if e.startswith(("citation_invalid", "unsupported"))]
     if blocking:  # never let an unverifiable decision through
+        # the route comes from the store, not from the rejected record: a fraud referral is never lost
+        suspicious = (store.consistency is not None and store.consistency.status == "inconsistent") or             (store.fraud is not None and store.fraud.score >= fraud.REVIEW_THRESHOLD)
         rec = rec.model_copy(update={
-            "decision": "undetermined", "route": "human_review", "needs_human_review": True,
+            "decision": "undetermined", "route": "fraud_review" if suspicious else "human_review",
+            "needs_human_review": True,
             "eligible_amount_eur": None, "confidence": 0.0,
             "error_states": sorted(set(rec.error_states) | {ErrorState.CITATION_INVALID, ErrorState.NEEDS_HUMAN_REVIEW},
                                    key=lambda s: s.value),

@@ -34,11 +34,12 @@ def store_schema_errors(store: EvidenceStore) -> list[str]:
 
 def _numbers(text: str) -> set[float]:
     out = set()
-    for m in re.findall(r"\d{4}-\d{2}-\d{2}|\d+(?:[.,]\d+)?", text):
+    # dates first, then numbers with a space as thousands separator ("12 345", "1 850,00"), then plain numbers
+    for m in re.findall(r"\d{4}-\d{2}-\d{2}|(?<![\d.,])\d{1,3}(?:[   ]\d{3})+(?![\d])(?:[.,]\d+)?|\d+(?:[.,]\d+)?", text):
         if "-" in m:
             out.add(m)  # dates kept as strings
         else:
-            out.add(float(m.replace(",", ".")))
+            out.add(float(re.sub(r"[   ]", "", m).replace(",", ".")))
     return out
 
 

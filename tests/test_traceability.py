@@ -109,3 +109,14 @@ def test_eligible_amount_must_come_from_reasoning(jury_claims, index):
     bad = res.decision.model_copy(deep=True)
     bad.eligible_amount_eur = 12345.0
     assert any("eligible amount" in e for e in check_decision(bad, res.store, index))
+
+
+def test_blocked_decision_keeps_fraud_referral(jury_claims, index):
+    from vericlaim.orchestrator import guard
+
+    res = run(jury_claims["CLM-SYN-003"], index)
+    bad = res.decision.model_copy(deep=True)
+    bad.reasoning[0].citations.append("ev-image-hallucinated")
+    bad.citations.append("ev-image-hallucinated")
+    rec, _ = guard(bad, res.store, index, res.retrieval)
+    assert rec.route == "fraud_review" and rec.eligible_amount_eur is None

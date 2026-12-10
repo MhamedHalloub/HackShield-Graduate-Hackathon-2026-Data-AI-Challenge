@@ -8,6 +8,7 @@ from __future__ import annotations
 import base64
 import io
 import json
+import re
 from datetime import datetime
 from pathlib import Path
 
@@ -318,6 +319,57 @@ st.markdown(
 st.caption(f"Analyse en {res.latency_s * 1000:.0f} ms - {len(store.evidences)} preuves - "
            f"{res.model_calls} appel(s) a un modele IA - cout estime {res.est_cost_eur:.4f} EUR")
 
+@st.fragment
+def lie_test(dec, store, retrieval) -> None:
+    """Falsify the decision like a hallucinating model would, then run it through the final gate.
+    A fragment: clicking reruns only this block, so the page stays on the Decision tab."""
+    with st.expander("Test anti-hallucination : et si le decideur mentait ?"):
+        st.caption("On modifie volontairement la decision, comme le ferait un modele d'IA qui hallucine, "
+                   "puis on la passe par le meme controle final que toutes les decisions (regles ou LLM).")
+        lie = st.radio("Mensonge a injecter", ["invent", "amount"], horizontal=True,
+                       format_func={"invent": "Citer une preuve qui n'existe pas",
+                                    "amount": "Annoncer un montant que rien ne justifie"}.get)
+        if not st.button("Lancer le test", type="primary"):
+            return
+        from vericlaim.orchestrator import guard
+        bad = dec.model_copy(deep=True)
+        if lie == "invent":
+            bad.reasoning[0].citations.append("ev-photo-inventee-damage")
+            bad.citations.append("ev-photo-inventee-damage")
+            what = "l'etape 1 cite aussi une photo `ev-photo-inventee-damage` qui n'existe pas"
+        else:
+            bad.reasoning[-1].statement += " Montant eligible : 12 345 EUR."
+            bad.eligible_amount_eur = 12345.0
+            what = "la decision annonce **12 345 EUR a verser**, un montant qu'aucune preuve ne contient"
+        checked, errs = guard(bad, store, index(), retrieval)
+        blocking = [e for e in errs if e.startswith(("citation_invalid", "unsupported"))]
+        l, r = st.columns(2)
+        with l:
+            st.markdown(f"**1. Decision falsifiee :** {what}.")
+        with r:
+            plain = []
+            for e in blocking:
+                m = re.search(r"evidence '([^']+)' not in EvidenceStore", e)
+                if m:
+                    plain.append(f"la preuve `{m.group(1)}` n'existe pas dans le dossier")
+                elif "eligible amount" in e:
+                    plain.append("le montant a verser ne decoule d'aucune etape du raisonnement")
+                elif e.startswith("unsupported") and " states " in e:
+                    nums = re.findall(r"\d+(?:\.\d+)?", e.split(" states ", 1)[1].split("not found")[0])
+                    plain.append(", ".join(eur(float(n)) for n in nums) + " : aucune preuve citee ne contient ce chiffre")
+                elif not e.startswith("citation_invalid: decision citations differ"):
+                    plain.append(e.split(":", 1)[-1].strip())
+            st.markdown("**2. Controle final :**\n" + "\n".join(f"- {x}" for x in dict.fromkeys(plain)))
+            st.caption("Codes : " + ", ".join(sorted({e.split(":")[0] for e in blocking})))
+        if blocking:
+            st.success(f"**Bloque.** Avant : {ROUTE[dec.route][0]}"
+                       + (f", {eur(dec.eligible_amount_eur)}" if dec.eligible_amount_eur else "")
+                       + f". Apres : {ROUTE[checked.route][0]}, sans montant. "
+                       "Une decision qui n'est pas verifiable n'est jamais appliquee.")
+        else:
+            st.error("Non bloque.")
+
+
 tabs = st.tabs(["1. Dossier", "2. Specialistes", "3. Preuves", "4. Decision", "5. Revue humaine", "6. Evaluation"])
 
 # ------------------------------------------------------------------ 1. dossier
@@ -414,6 +466,7 @@ with tabs[2]:
 
 # ------------------------------------------------------------------ 4. decision
 with tabs[3]:
+    lie_test(dec, store, res.retrieval)
     c1, c2 = st.columns([3, 2])
     with c1:
         st.subheader("En bref")
@@ -426,31 +479,6 @@ with tabs[3]:
         else:
             st.success(f"Les {len(dec.citations)} citations ont ete verifiees : elles existent, sont bien formees, "
                        "et chaque chiffre correspond a la preuve citee.")
-        with st.expander("Test anti-hallucination : et si le decideur mentait ?"):
-            st.caption("On modifie volontairement la decision ci-dessous, comme le ferait un modele d'IA qui "
-                       "hallucine, puis on la passe par le meme controle final que toutes les decisions.")
-            lie = st.radio("Mensonge a injecter", ["invent", "amount"], horizontal=True,
-                           format_func={"invent": "Citer une preuve qui n'existe pas",
-                                        "amount": "Annoncer un montant que rien ne justifie"}.get)
-            if st.button("Lancer le test"):
-                from vericlaim.orchestrator import guard
-                bad = dec.model_copy(deep=True)
-                if lie == "invent":
-                    bad.reasoning[0].citations.append("ev-photo-inventee-damage")
-                    bad.citations.append("ev-photo-inventee-damage")
-                    st.markdown("**Decision falsifiee :** l'etape 1 cite aussi `ev-photo-inventee-damage`.")
-                else:
-                    bad.reasoning[-1].statement += " Montant eligible : 12 345 EUR."
-                    bad.eligible_amount_eur = 12345.0
-                    st.markdown("**Decision falsifiee :** la derniere etape annonce *12 345 EUR a verser*.")
-                checked, errs = guard(bad, store, index(), res.retrieval)
-                for e in errs:
-                    st.code(e, language=None)
-                if any(e.startswith(("citation_invalid", "unsupported")) for e in errs):
-                    st.success("Bloque : la decision n'est pas verifiable, elle n'est pas appliquee. "
-                               "Le dossier part en revue humaine, sans montant.")
-                else:
-                    st.error("Non bloque.")
         st.subheader(f"Raisonnement detaille ({'regles' if dec.arbiter == 'rules' else 'LLM local'})")
         for n, s in enumerate(dec.reasoning, 1):
             st.markdown(f"**{n}.** {s.statement}")

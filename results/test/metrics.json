@@ -99,8 +99,8 @@
   }
  },
  "operations": {
-  "latency_mean_s": 0.0053,
-  "latency_p95_s": 0.0053,
+  "latency_mean_s": 0.0128,
+  "latency_p95_s": 0.0138,
   "cost_per_claim_eur": 0.0,
   "model_calls_total": 0,
   "regenerations_total": 0

@@ -101,9 +101,9 @@
   }
  },
  "operations": {
-  "latency_mean_s": 0.2037,
-  "latency_p95_s": 0.2275,
-  "cost_per_claim_eur": 1e-06,
+  "latency_mean_s": 0.3171,
+  "latency_p95_s": 0.222,
+  "cost_per_claim_eur": 2e-06,
   "model_calls_total": 0,
   "regenerations_total": 0
  },
@@ -266,7 +266,7 @@
    "signals": [
     "image_no_damage"
    ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
+   "explanation": "Il manque une photo montrant le dommage. Aucune conclusion n'est inventee."
   },
   {
    "claim_id": "CLM-TEST-024",
@@ -532,7 +532,7 @@
    "signals": [
     "image_no_damage"
    ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
+   "explanation": "Il manque une photo montrant le dommage. Aucune conclusion n'est inventee."
   },
   {
    "claim_id": "CLM-TEST-128",
@@ -556,7 +556,7 @@
    "signals": [
     "image_no_damage"
    ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
+   "explanation": "Il manque une photo montrant le dommage. Aucune conclusion n'est inventee."
   },
   {
    "claim_id": "CLM-TEST-131",
@@ -585,7 +585,7 @@
     "image_no_damage",
     "policy_recent"
    ],
-   "explanation": "Pieces manquantes ou inexploitables : photo montrant le dommage. Aucune conclusion n'est inventee."
+   "explanation": "Il manque une photo montrant le dommage. Aucune conclusion n'est inventee."
   },
   {
    "claim_id": "CLM-TEST-140",
