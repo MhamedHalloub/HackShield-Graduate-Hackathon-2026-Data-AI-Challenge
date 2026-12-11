@@ -41,7 +41,9 @@ automatic precision, 2 frauds paid). Side-of-car estimation is our first next st
 (`results/test-photos`, [docs/VISION.md](docs/VISION.md)).
 
 The four official cases (`data/synthetic-dataset`) are 4/4 correct with the required citations
-(`results/jury/metrics.json`). Full discussion of errors, false positives and limits: [REPORT](report/) and
+(`results/jury/metrics.json`). CLM-SYN-004 shows a fraud score of 0.75 but a *low* risk on purpose: the claim is
+refused under the C-02 exclusion, so nothing is paid and the suspicious documents carry no financial risk; the
+signals stay in the EvidenceStore for audit. Full discussion of errors, false positives and limits: [REPORT](report/) and
 [docs/EVALUATION_PROTOCOL.md](docs/EVALUATION_PROTOCOL.md).
 
 ## Install

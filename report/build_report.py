@@ -482,6 +482,9 @@ def build():
         "human review rather than a guess.",
         "Fraud weights are expert-set and tuned on synthetic dev data, not learned from real fraud history.",
         "Audio declarations are not handled.",
+        "Not measured: performance on real claims and real fraud (no labelled data available to us), bias across "
+        "vehicle types or regions, quality of the client letters beyond our own reading, and the time a handler "
+        "actually saves.",
     ])
 
     # 12 challenges
@@ -497,7 +500,7 @@ def build():
         "photo did not say where the damage was. Fixed with the strict zone policy, validated on fresh check sets.",
         "Next steps: viewpoint (side of car) estimation on real photos, to restore automation under the strict policy; zero-shot classifier (bart-large-mnli) as fallback for unseen wording; hybrid dense+BM25 "
         "retrieval with reranker for long real contracts; learn fraud weights from labelled history with "
-        "calibration; side-of-vehicle estimation on real photos; Whisper for audio declarations; persistence "
+        "calibration; Whisper for audio declarations; persistence "
         "(Supabase) and tracing (Langfuse); LLM-as-judge comparative evaluation of letters.",
     ])
     s.append(p("Repository: fork of HackShield-Graduate-Hackathon-2026-Data-AI-Challenge, branch "
