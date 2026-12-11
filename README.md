@@ -9,6 +9,10 @@ verified citations and a draft letter.
   human review portal and evaluation dashboard.
 - **100 % local:** no API key, no data leaves the machine (optional local models through Ollama).
 
+**Demo video (3 min 20, captioned):** [demo/VeriClaim_demo.mp4](demo/VeriClaim_demo.mp4): work queue, the four
+official cases, two fraud attempts uploaded live, the anti-hallucination test, and the results. Recorded from
+the running app by `demo/record_demo.py` (no editing).
+
 ## Results (held-out test split, 200 synthetic claims never used for tuning)
 
 | Metric | Value |
